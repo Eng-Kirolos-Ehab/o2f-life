@@ -36,7 +36,8 @@
     "ogImage": "/assets/images/og-image.webp"
   },
   "analytics": {
-    "plausibleDomain": "o2f.life"
+    "plausibleDomain": "o2f.life",
+    "metaPixelId": ""
   },
   "stats": {
     "years": "20+",
