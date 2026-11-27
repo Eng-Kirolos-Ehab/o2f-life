@@ -1,0 +1,87 @@
+---
+layout: false
+permalink: /sleep/
+eleventyExcludeFromCollections: true
+---
+{# Nov 27: sleep-cycle calculator (lead magnet for the sleep reel, keyword «نوم»). 90-min cycles + 15 min to fall asleep. #}
+{% set wa = site.social.whatsapp | replace('+', '') %}
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1424">
+<title>حاسبة دورات النوم | O2F LIFE</title>
+<meta name="description" content="احسب أحسن وقت تنام فيه عشان تصحى في آخر دورة النوم وتقوم خفيف. كل دورة تقريباً ٩٠ دقيقة.">
+<meta property="og:title" content="حاسبة دورات النوم | O2F LIFE">
+<meta property="og:image" content="https://o2-f.com/assets/images/og-image.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:radial-gradient(circle at 50% 0%,#1d2c4a 0%,#0b1424 65%);color:#eef3ff;font-family:Tajawal,system-ui,sans-serif;display:flex;justify-content:center;padding:28px 16px 40px}
+.wrap{width:100%;max-width:460px;display:flex;flex-direction:column;gap:14px}
+h1{font-size:28px;font-weight:800;text-align:center}
+.sub{color:rgba(238,243,255,.72);font-size:15px;text-align:center;line-height:1.7}
+.tabs{display:flex;background:rgba(255,255,255,.07);border-radius:16px;padding:5px;gap:5px}
+.tabs button{flex:1;font:inherit;font-weight:800;font-size:15px;padding:11px;border:0;border-radius:12px;background:none;color:#eef3ff;cursor:pointer}
+.tabs button.on{background:#ffd27a;color:#0b1424}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:18px}
+label{display:block;font-weight:800;margin-bottom:10px}
+input[type=time]{width:100%;font:inherit;font-size:28px;font-weight:800;text-align:center;padding:12px;border-radius:14px;border:2px solid #ffd27a;background:#0b1424;color:#fff}
+.go{width:100%;margin-top:12px;font:inherit;font-weight:800;font-size:18px;padding:14px;border:0;border-radius:14px;background:#ffd27a;color:#0b1424;cursor:pointer}
+.res{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.r{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.07);font-size:15px}
+.r b{font-size:26px;direction:ltr}
+.r.best{background:rgba(255,210,122,.16);border:1px solid #ffd27a}
+.note{font-size:13px;color:rgba(238,243,255,.6);line-height:1.7}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:17px;padding:15px;border-radius:16px;background:linear-gradient(135deg,#a8ff78,#00d9a3);color:#06110d}
+.btn.ghost{background:none;border:1px solid rgba(255,255,255,.25);color:#eef3ff}
+.src{font-size:12px;color:rgba(238,243,255,.5);text-align:center}
+.src a{color:inherit}
+</style>
+{% include "partials/meta-pixel.njk" %}
+</head>
+<body>
+<div class="wrap">
+  <h1>حاسبة دورات النوم 🌙</h1>
+  <p class="sub">نومك يمشي على دورات، كل دورة تقريباً ٩٠ دقيقة. لو صحيت في آخر الدورة تقوم خفيف، ولو صحيت في نص النوم العميق تقوم ثقيل حتى لو نمت كفاية.</p>
+
+  <div class="tabs"><button class="on" data-m="wake">أبغى أصحى الساعة</button><button data-m="now">بنام الحين</button></div>
+
+  <div class="card" id="cWake">
+    <label for="t">متى تبغى تصحى؟</label>
+    <input type="time" id="t" value="07:00">
+    <button class="go" id="calc">احسب وقت نومي</button>
+  </div>
+
+  <div class="res" id="res"></div>
+  <p class="note" id="nt">حسبنا ١٥ دقيقة لين تغفى. ٥ أو ٦ دورات أحسن شي لأغلب الناس.</p>
+
+  <a class="btn" target="_blank" rel="noopener" data-track="sleep-wa"
+     href="https://wa.me/{{ wa }}?text={{ 'هلا أسامة، جربت حاسبة النوم وحاب أضبط نومي وجسمي' | urlencode }}">تبغى خطة نوم وأكل وتمرين على تحاليلك؟ كلّمني</a>
+  <a class="btn ghost" href="/link/">كل روابط أسامة</a>
+  <p class="src">المصدر: <a href="https://pubmed.ncbi.nlm.nih.gov/31692489/" target="_blank" rel="noopener">Hilditch &amp; McHill, Nat Sci Sleep 2019</a> · O2F LIFE</p>
+</div>
+<script>
+(function(){
+  var CYC=90,FALL=15,mode='wake',res=document.getElementById('res'),card=document.getElementById('cWake');
+  function fmt(m){m=((m%1440)+1440)%1440;var h=Math.floor(m/60),mi=m%60,ap=h<12?'ص':'م',h12=h%12||12;return h12+':'+String(mi).padStart(2,'0')+' '+ap}
+  function row(time,c,best){return '<div class="r'+(best?' best':'')+'"><span>'+c+' دورات · '+(c*1.5)+' ساعة'+(best?' ⭐':'')+'</span><b>'+time+'</b></div>'}
+  function calc(){
+    var h='';
+    if(mode==='wake'){var v=document.getElementById('t').value.split(':'),w=(+v[0])*60+(+v[1]);
+      h='<div class="note">نام الساعة:</div>';[6,5,4].forEach(function(c){h+=row(fmt(w-c*CYC-FALL),c,c===5||c===6)});}
+    else{var d=new Date(),n=d.getHours()*60+d.getMinutes();
+      h='<div class="note">لو نمت الحين، صحّ الساعة:</div>';[4,5,6].forEach(function(c){h+=row(fmt(n+FALL+c*CYC),c,c===5||c===6)});}
+    res.innerHTML=h;
+  }
+  document.getElementById('calc').onclick=calc;
+  document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){
+    document.querySelectorAll('.tabs button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+    mode=b.dataset.m;card.style.display=mode==='wake'?'':'none';calc();}});
+  calc();
+})();
+</script>
+</body>
+</html>
