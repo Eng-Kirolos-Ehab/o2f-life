@@ -257,6 +257,7 @@ p,li,span{color:var(--muted);line-height:1.8}
 @keyframes moveRight{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media(max-width:1050px){.grid2,.tab-panel,.before-wrap{grid-template-columns:1fr}.plans,.steps,.cards3,.detail-grid{grid-template-columns:1fr 1fr}.coach-photo{min-height:520px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-grid{grid-template-columns:1fr 1fr}.dock{bottom:18px!important;top:auto!important}}
 @media(max-width:720px){.section{padding:68px 16px}.hero{min-height:auto;padding-top:92px;padding-bottom:110px}.journey,.plans,.steps,.cards3,.ba,.gallery-grid{grid-template-columns:1fr}.dock{bottom:14px!important;top:auto!important;max-width:calc(100vw - 18px);overflow:visible;justify-content:flex-start}.dock a,.dock button{font-size:11px;padding:9px 10px}.lead{text-align:center}.btns{flex-direction:column}.btn{width:100%}.coach-media{order:-1}.coach-photo{min-height:430px}.stats{grid-template-columns:1fr 1fr}.stats span{min-height:82px}.tabs-nav{grid-template-columns:1fr;border-radius:26px}.visual{min-height:320px;order:-1}.tab-panel.active{display:flex;flex-direction:column}.ba{min-height:auto}.ba-card{min-height:330px}.plans .highlight{order:-1}.result-card{grid-template-columns:1fr}.month-picker{grid-template-columns:1fr 1fr}.marquee{gap:12px;mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}.marquee-row{gap:12px}.marquee-row.row-a{animation-duration:82s}.marquee-row.row-b{animation-duration:96s}.comment-card{flex-basis:min(78vw,300px);width:min(78vw,300px);min-height:210px}.gallery-item,.gallery-item.big{grid-row:auto;height:260px}h1{font-size:clamp(42px,13vw,66px)}.v2-footer{flex-direction:column;text-align:center;gap:10px}}
+.offer-strip{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;position:relative;z-index:5;margin:0 auto;padding:10px 16px;background:linear-gradient(90deg,#a8ff78,#00d9a3);color:#06110d;text-decoration:none;font-weight:950;font-size:clamp(13px,1.6vw,16px);text-align:center}.offer-strip b{background:#06110d;color:#a8ff78;border-radius:999px;padding:3px 10px;font-size:12px}.offer-strip span{color:#06110d}
 </style>
 
 <div class="o2f-bg" id="o2fBg"></div>
@@ -276,6 +277,14 @@ p,li,span{color:var(--muted);line-height:1.8}
   <main class="o2f-main">
 
     
+    
+    <a class="offer-strip" id="offerStrip" href="#plans" data-track="offer-strip">
+      <b>عرض لين ٣٠ نوفمبر</b><span>🎁 اشترك ٣ شهور، والشهر الرابع هدية</span><span>←</span>
+    </a>
+    <script>(function(){var e=document.getElementById('offerStrip');if(e&&Date.now()>new Date('2026-11-30T23:59:59+02:00').getTime())e.remove();})();</script>
+    
+
+    
     <section class="section hero" id="hero">
       <div class="container">
         <span class="kicker">أسامة عمران · مستشار صحة وعافية</span>
@@ -288,7 +297,7 @@ p,li,span{color:var(--muted);line-height:1.8}
         
         <a class="labs-cta glass" data-track="hero-labs" href="https://wa.me/201279777609?text=%D9%87%D9%84%D8%A7%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B1%D8%B3%D9%84%20%D9%84%D9%83%20%D8%AA%D8%AD%D8%A7%D9%84%D9%8A%D9%84%D9%8A%20%D8%B9%D8%B4%D8%A7%D9%86%20%D8%AA%D9%82%D8%B1%D8%A3%D9%87%D8%A7%20%D9%88%D8%AA%D9%82%D9%88%D9%84%20%D9%84%D9%8A%20%D9%88%D8%B4%20%D9%8A%D9%86%D8%A7%D8%B3%D8%A8%20%D8%AC%D8%B3%D9%85%D9%8A" target="_blank" rel="noopener">
           <span class="labs-ico" aria-hidden="true">🧪</span>
-          <span class="labs-txt"><b>حاب خطة كاملة وقراءة سليمة لتحاليلك؟</b><small>أرسل لي تحاليلك على الواتساب، وأقول لك وش يحتاج جسمك قبل ما تبدأ.</small></span>
+          <span class="labs-txt"><b>أقرأ لك تحاليلك ببلاش</b><small>أرسل لي تحاليلك على الواتساب، وأقول لك وش يحتاج جسمك قبل ما تبدأ.</small></span>
           <span class="labs-go">أرسل تحاليلك ←</span>
         </a>
         <div class="journey">
@@ -521,10 +530,10 @@ p,li,span{color:var(--muted);line-height:1.8}
         </div>
         
         <div class="gallery-grid">
-          <figure class="gallery-item big glass"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=85" alt="تدريب"><span>تدريب</span></figure>
+          <figure class="gallery-item big glass"><img src="/assets/images/gallery-home-coaching.webp" alt="تدريب"><span>تدريب</span></figure>
           <figure class="gallery-item glass"><img src="https://images.unsplash.com/photo-1494390248081-4e521a5940db?auto=format&fit=crop&w=900&q=85" alt="تغذية"><span>تغذية</span></figure>
           <figure class="gallery-item glass"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85" alt="تقدم"><span>تقدم</span></figure>
-          <figure class="gallery-item glass"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=85" alt="تعافي"><span>تعافي</span></figure>
+          <figure class="gallery-item glass"><img src="/assets/images/gallery-home-recovery.webp" alt="تعافي"><span>تعافي</span></figure>
           <figure class="gallery-item big glass"><img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=900&q=85" alt="تحول"><span>تحول</span></figure>
         </div>
         
