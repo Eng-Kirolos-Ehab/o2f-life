@@ -189,7 +189,7 @@ p,li,span{color:var(--muted);line-height:1.8}
             <span class="chip">{{ chip }}</span>
             {% endfor %}
           </div>
-          <a class="btn primary" href="#how" style="margin-top:18px">{{ hv2.coach.cta }}</a>
+          <a class="btn primary" href="#programs" style="margin-top:18px">{{ hv2.coach.cta }}</a>
         </article>
         <div class="coach-media">
           <div class="coach-photo glass">
@@ -243,6 +243,7 @@ p,li,span{color:var(--muted);line-height:1.8}
       </div>
     </section>
 
+    {% if hv2.show_how %}
     {# ── HOW IT WORKS ── #}
     <section class="section" id="how">
       <div class="container">
@@ -262,6 +263,8 @@ p,li,span{color:var(--muted);line-height:1.8}
       </div>
     </section>
 
+    {% endif %}
+    {% if hv2.show_results %}
     {# ── RESULTS ── #}
     <section class="section" id="results">
       <div class="container before-wrap">
@@ -291,6 +294,7 @@ p,li,span{color:var(--muted);line-height:1.8}
       </div>
     </section>
 
+    {% endif %}
     {# ── GALLERY ── #}
     <section class="section" id="gallery">
       <div class="container">
