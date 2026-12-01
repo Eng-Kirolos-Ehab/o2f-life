@@ -19,7 +19,7 @@
         "عادات مستدامة"
       ],
       "stats": {
-        "years_label": "سنة",
+        "years_label": "سنة · من 1998",
         "clients_label": "عميل",
         "custom_label": "مخصص",
         "support_label": "دعم"
@@ -230,7 +230,7 @@
       ],
       "cta": "See how it works",
       "stats": {
-        "years_label": "Years",
+        "years_label": "Years · since 1998",
         "clients_label": "Clients",
         "custom_label": "Custom",
         "support_label": "Support"

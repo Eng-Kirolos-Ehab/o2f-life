@@ -39,7 +39,7 @@ description: "تواصل مع الكوتش أسامة عمران على واتس
       <span class="text-brand-mint text-sm mt-3" dir="ltr">{{ site.whatsapp }}</span>
     </a>
 
-    {# Email #}
+    {% if site.email %}{# Email #}
     <a href="mailto:{{ site.email }}"
        class="card flex flex-col hover:border-brand-mint transition-colors">
       <div class="h-10 w-10 rounded-lg bg-brand-mint/15 text-brand-mint flex items-center justify-center mb-3">
@@ -48,7 +48,7 @@ description: "تواصل مع الكوتش أسامة عمران على واتس
       <h3 class="text-xl mb-1">{{ pages.contact.ar.cards.email.title }}</h3>
       <p class="text-brand-off/70 text-sm">{{ pages.contact.ar.cards.email.description }}</p>
       <span class="text-brand-mint text-sm mt-3" dir="ltr">{{ site.email }}</span>
-    </a>
+    </a>{% endif %}
 
     {% if site.social.instagram %}
     <a href="{{ site.social.instagram }}" target="_blank" rel="noopener"
