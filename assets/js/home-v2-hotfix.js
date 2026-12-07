@@ -46,7 +46,6 @@
           ['Maged Fathy','Strength Plan','The progress was measurable and the system made sense from day one.','ltr',0],
           ['Youssef Amin','Wellness','The lifestyle changes improved my day, not just my workouts.','ltr',1],
           ['نورهان علي','متابعة مستمرة','الدعم المستمر خلاني أكمل حتى لما الحماس قل.','rtl',2],
-          ['Sherif Nour','Nutrition Plan','Having a structure that adapts to my schedule made it sustainable.','ltr',3],
           ['هدى إبراهيم','برنامج صحي','الخطة كانت واضحة ومش معقدة، وده خلاني أستمر من غير ضغط.','rtl',4],
           ['Rami Hassan','Competition Prep','Every week felt like a clear step forward, not just hard work.','ltr',5],
           ['منى فاروق','إنقاص وزن','شعرت إن فيه اهتمام فعلي بوضعي، مش مجرد برنامج جاهز.','rtl',0],
@@ -54,8 +53,6 @@
         ];
         var commentsB=[
           ['Ahmed Tarek','Competition Prep','Training, nutrition, and support were connected in one simple system.','ltr'],
-          ['ليلى حسن','Anti-Aging','الخطة كانت ماشية مع يومي ومش محتاجة تعقيد عشان ألتزم.','rtl'],
-          ['Salma Nabil','Therapeutic Nutrition','The weekly structure made training easier to stick to.','ltr'],
           ['يوسف عادل','تحول جسم','حسيت إن فيه نظام واضح مش مجرد نصائح عامة.','rtl'],
           ['Nada Fouad','Lifestyle Plan','The plan was practical and still felt premium.','ltr'],
           ['أحمد مصطفى','إعداد بطولة','المتابعة كانت دقيقة وخلتني أجهز بشكل أقوى.','rtl'],
