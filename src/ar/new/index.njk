@@ -172,9 +172,8 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}footer a:hover{color:var(--aqua)
 <section id="plan"><div class="wrap">
   <div class="sh reveal"><span class="kick">الباقة</span><h2>{{ plan.name }}</h2><p>{{ plan.blurb }}</p></div>
   <div class="price reveal">
-    <div class="tabs" id="reg"><button data-r="eg" class="on">مصر</button><button data-r="gulf">الخليج</button><button data-r="intl">دولي</button></div><br>
     <div class="tabs" id="dur"><button data-d="m1">شهر</button><button data-d="m3" class="on">٣ شهور</button><button data-d="m6">٦ شهور</button></div>
-    <div class="amt"><span id="amt">{{ plan.eg_m3 }}</span> <small id="cur">جنيه</small></div>
+    <div class="amt"><span id="amt">{{ plan.intl_m3 }}</span> <small id="cur">دولار</small></div>
     <div class="per" id="per">للـ٣ شهور</div>
     <ul>{% for f in plan.features %}<li>{{ f }}</li>{% endfor %}</ul>
     <a class="btn p" id="buy" target="_blank" rel="noopener" href="https://wa.me/{{ wa }}?text={{ ('السلام عليكم كوتش أسامة، حاب أشترك في ' + plan.name) | urlencode }}">اشترك على الواتساب ←</a>
@@ -212,10 +211,13 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}footer a:hover{color:var(--aqua)
 <a class="wa" aria-label="واتساب" target="_blank" rel="noopener" href="https://wa.me/{{ wa }}"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
 
 <script>
-const P={eg:{m1:{{ plan.eg_m1 }},m3:{{ plan.eg_m3 }},m6:{{ plan.eg_m6 }},c:'جنيه'},gulf:{m1:{{ plan.gulf_m1 }},m3:{{ plan.gulf_m3 }},m6:{{ plan.gulf_m6 }},c:'دولار'},intl:{m1:{{ plan.intl_m1 }},m3:{{ plan.intl_m3 }},m6:{{ plan.intl_m6 }},c:'دولار'}};
-const PER={m1:'للشهر',m3:'للـ٣ شهور',m6:'للـ٦ شهور'};let r='eg',d='m3';
+const P={eg:{m1:{{ plan.eg_m1 }},m3:{{ plan.eg_m3 }},m6:{{ plan.eg_m6 }},c:'جنيه'},intl:{m1:{{ plan.intl_m1 }},m3:{{ plan.intl_m3 }},m6:{{ plan.intl_m6 }},c:'دولار'}};
+const PER={m1:'للشهر',m3:'للـ٣ شهور',m6:'للـ٦ شهور'};let r='intl',d='m3';
 function upd(){document.getElementById('amt').textContent=P[r][d].toLocaleString('en');document.getElementById('cur').textContent=P[r].c;document.getElementById('per').textContent=PER[d];}
-document.querySelectorAll('#reg button').forEach(b=>b.onclick=()=>{r=b.dataset.r;document.querySelectorAll('#reg button').forEach(x=>x.classList.toggle('on',x===b));upd()});
+// السعر حسب البلد تلقائياً (نفس الموقع الحالي): مصر = جنيه، أي بلد ثاني = دولار. ما فيه اختيار يدوي.
+(function(){let c=null;try{c=localStorage.getItem('o2f_region_auto')}catch(e){}
+ if(c){r=c==='egypt'?'eg':'intl';upd();return}
+ fetch('https://ipapi.co/json/').then(x=>x.json()).then(j=>{const cc=j&&j.country_code||'';const reg=cc==='EG'?'egypt':(['SA','AE','KW','QA','BH','OM'].includes(cc)?'gulf':'international');try{localStorage.setItem('o2f_region_auto',reg)}catch(e){}r=reg==='egypt'?'eg':'intl';upd()}).catch(()=>{});})();
 document.querySelectorAll('#dur button').forEach(b=>b.onclick=()=>{d=b.dataset.d;document.querySelectorAll('#dur button').forEach(x=>x.classList.toggle('on',x===b));upd()});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
