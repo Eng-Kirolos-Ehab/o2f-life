@@ -4,7 +4,7 @@ const path = require('path');
 const site = path.join(__dirname, '..', '_site');
 const pairs = [
   ['en/home-v2/index.html', 'en/index.html'],
-  ['ar/home-v2/index.html', 'ar/index.html']
+  ['ar/new/index.html', 'ar/index.html']
 ];
 
 for (const pair of pairs) {
