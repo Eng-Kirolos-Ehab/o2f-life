@@ -1,75 +1,105 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#0B1220">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://o2-f.com/ar/">
+<title>أسامة عمران | مستشار صحة وعافية · O2F LIFE</title>
+<meta name="description" content="برنامج أكل وتمرين ومكملات مبني على تحاليلك، مع متابعة أسبوعية. أسامة عمران، مستشار صحة وعافية من 1998.">
+<link rel="icon" href="/assets/images/favicon.webp">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#081310;--bg2:#0d1c18;--card:#10231e;--line:rgba(133,206,209,.18);--aqua:#85CED1;--aqua2:#5fb8bc;--lime:#b6ff6a;--text:#eef7f4;--muted:#a9c2bb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Tajawal,system-ui,sans-serif;font-size:18px;line-height:1.8;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.f{font-family:Alexandria,sans-serif}
+.wrap{max-width:1160px;margin:auto;padding:0 20px}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(8,19,16,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font:900 24px Alexandria;letter-spacing:.5px}.brand b{color:var(--aqua)}
+.links{display:flex;gap:26px;font-weight:700;font-size:16px}.links a{color:var(--muted)}.links a:hover{color:var(--aqua)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:800 17px Alexandria;padding:14px 28px;border-radius:999px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--aqua);color:#06201c;box-shadow:0 10px 30px rgba(133,206,209,.35)}
+.btn.g{border:1.5px solid var(--line);color:var(--text)}
+.btn.s{padding:10px 20px;font-size:15px}
+@media(max-width:860px){.links{display:none}}
+/* hero */
+.hero{position:relative;padding:70px 0 40px;overflow:hidden}
+.hero:before{content:"";position:absolute;width:900px;height:900px;left:-300px;top:-300px;background:radial-gradient(circle,rgba(133,206,209,.20),transparent 60%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.kick{display:inline-block;font:700 15px Alexandria;color:var(--aqua);background:rgba(133,206,209,.1);border:1px solid var(--line);padding:6px 16px;border-radius:999px}
+.hero h1{font-size:clamp(38px,5.4vw,66px);line-height:1.2;margin:18px 0 16px;font-weight:900}
+.hero h1 em{font-style:normal;color:var(--aqua)}
+.hero p.lead{color:var(--muted);font-size:20px;max-width:560px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.photo{position:relative}
+.photo img{width:100%;border-radius:32px;display:block;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.photo .badge{position:absolute;bottom:22px;right:-14px;background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:12px 18px;font:800 16px Alexandria;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.photo .badge span{display:block;font:900 30px Alexandria;color:var(--aqua)}
+.hero .wrap.s{display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.photo{max-width:420px;margin:auto}.photo .badge{right:8px}}
+/* strip */
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:30px auto 0}
+.strip div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;text-align:center}
+.strip b{display:block;font:900 26px Alexandria;color:var(--aqua)}.strip span{color:var(--muted);font-size:15px}
+@media(max-width:760px){.strip{grid-template-columns:1fr 1fr}}
+/* sections */
+section{padding:84px 0}
+.sh{text-align:center;max-width:720px;margin:0 auto 44px}
+.sh h2{font-size:clamp(30px,3.8vw,44px);line-height:1.3;font-weight:900;margin:12px 0}
+.sh p{color:var(--muted)}
+.alt{background:var(--bg2)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px;position:relative}
+.step .n{width:52px;height:52px;border-radius:16px;background:var(--aqua);color:#06201c;font:900 24px Alexandria;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.step h3{font-size:23px;margin-bottom:6px}.step p{color:var(--muted)}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+/* labs */
+.labs{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:linear-gradient(135deg,rgba(133,206,209,.16),rgba(133,206,209,.03));border:1px solid var(--line);border-radius:32px;padding:44px}
+.labs h2{font-size:clamp(28px,3.4vw,40px);line-height:1.3;font-weight:900}
+.labs ul{list-style:none;display:grid;gap:12px}
+.labs li{background:rgba(8,19,16,.55);border-radius:16px;padding:12px 18px;border:1px solid var(--line)}
+.labs li b{color:var(--aqua);font-family:Alexandria}
+@media(max-width:860px){.labs{grid-template-columns:1fr;padding:28px}}
+/* features */
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.feat div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;font-weight:700;display:flex;gap:14px;align-items:flex-start}
+.feat i{flex:none;font-style:normal;width:40px;height:40px;border-radius:12px;background:rgba(133,206,209,.14);display:flex;align-items:center;justify-content:center;font-size:20px}
+/* price */
+.price{max-width:640px;margin:auto;background:var(--card);border:2px solid var(--aqua);border-radius:32px;padding:36px;text-align:center;box-shadow:0 30px 80px rgba(133,206,209,.12)}
+.tabs{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px;gap:4px;margin:6px 0 10px;flex-wrap:wrap;justify-content:center}
+.tabs button{font:700 15px Alexandria;background:none;border:0;color:var(--muted);padding:9px 18px;border-radius:999px;cursor:pointer}
+.tabs button.on{background:var(--aqua);color:#06201c}
+.amt{font:900 64px Alexandria;color:var(--text);margin:10px 0 0}.amt small{font-size:22px;color:var(--muted)}
+.per{color:var(--muted);margin-bottom:20px}
+.price ul{list-style:none;text-align:right;display:grid;gap:10px;margin:22px 0 28px}
+.price li:before{content:"✓";color:var(--aqua);font-weight:900;margin-left:10px}
+/* yt */
+.yt{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.yt a{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:block;transition:transform .2s}
+.yt a:hover{transform:translateY(-3px)}
+.yt img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.yt div{padding:16px 20px;font:800 18px Alexandria}
+@media(max-width:760px){.yt{grid-template-columns:1fr}}
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:10px 0}
+summary{cursor:pointer;font:800 18px Alexandria;list-style:none}summary:after{content:"+";float:left;color:var(--aqua);font-size:24px}
+details[open] summary:after{content:"–"}details p{color:var(--muted);margin-top:10px}
+/* final */
+.final{text-align:center;padding:90px 20px;background:radial-gradient(circle at 50% 0,rgba(133,206,209,.22),transparent 60%)}
+.final h2{font-size:clamp(32px,4.4vw,52px);font-weight:900;line-height:1.25}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}footer a:hover{color:var(--aqua)}
+.wa{position:fixed;left:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+</style>
 
-  
-  <title>أسامة عمران | مستشار صحة وعافية — O2F life</title>
-  <meta name="description" content="أسامة عمران، مستشار صحة وعافية — برنامج تدريب وأكل مبني على تحاليلك، مع متابعة أسبوعية ونتائج عملاء حقيقية.">
-  <link rel="canonical" href="https://o2-f.com/ar/home-v2/">
-
-  
-  
-  <link rel="alternate" hreflang="en" href="https://o2-f.com/en/home-v2/">
-  <link rel="alternate" hreflang="ar" href="https://o2-f.com/ar/home-v2/">
-  <link rel="alternate" hreflang="x-default" href="https://o2-f.com/en/">
-  
-
-  
-  <meta property="og:site_name" content="O2F life">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="أسامة عمران | مستشار صحة وعافية">
-  <meta property="og:description" content="أسامة عمران، مستشار صحة وعافية — برنامج تدريب وأكل مبني على تحاليلك، مع متابعة أسبوعية ونتائج عملاء حقيقية.">
-  <meta property="og:image" content="https://o2-f.com/assets/images/og-image.webp">
-  <meta property="og:url" content="https://o2-f.com/ar/home-v2/">
-  <meta property="og:locale" content="ar_SA">
-  <meta name="twitter:card" content="summary_large_image">
-
-  
-  <link rel="icon" href="/assets/images/favicon.webp">
-  <link rel="apple-touch-icon" href="/assets/images/favicon.webp">
-
-  
-  <link rel="stylesheet" href="/assets/css/main.css">
-
-  
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
-
-  
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "name": "O2F life",
-        "url": "https://o2-f.com",
-        "logo": "https://o2-f.com/assets/images/logo.svg"
-      },
-      {
-        "@type": "Person",
-        "name": "Coach Osama Omran",
-        "url": "https://o2-f.com",
-        "jobTitle": "Online Fitness & Nutrition Coach"
-      },
-      {
-        "@type": "WebSite",
-        "url": "https://o2-f.com",
-        "name": "O2F life",
-        "inLanguage": ["ar","en"]
-      }
-    ]
-  }
-  </script>
-
-  
-  
-  <script defer data-domain="o2f.life"
-          src="https://plausible.io/js/script.js"></script>
-  
-  
 
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -82,1018 +112,117 @@ else if(h.indexOf('/start/')===0||h.indexOf('/start/')>-1&&h.indexOf('o2-f.com')
 
 
 </head>
-<body class="min-h-screen flex flex-col">
-  <header data-site-header
-        class="sticky top-0 z-40 border-b border-brand-line bg-brand-ink/80 backdrop-blur-md transition-shadow">
-  <div class="container-x flex h-16 items-center justify-between">
-    <a href="/ar/" class="flex items-center gap-2 font-display text-lg font-bold">
-      
-        <img src="/assets/images/logo.webp" alt="O2F life" class="h-9 w-auto object-contain">
-      
-    </a>
+<body>
 
-    
-    <nav class="hidden md:flex items-center gap-6 text-sm">
-      <a href="/ar/"                   class="text-brand-off/80 hover:text-brand-mint">الرئيسية</a>
-      <a href="/ar/about/"             class="text-brand-off/80 hover:text-brand-mint">عن أسامة</a>
-      <a href="/ar/services/"          class="text-brand-off/80 hover:text-brand-mint">الخدمات</a>
-      <a href="/ar/plans/"             class="text-brand-off/80 hover:text-brand-mint">الباقات</a>
-      <a href="/ar/gallery/"           class="text-brand-off/80 hover:text-brand-mint">المعرض</a>
-      <a href="/ar/blog/"              class="text-brand-off/80 hover:text-brand-mint">المقالات</a>
-      <a href="/ar/methylene-blue/"    class="text-brand-off/80 hover:text-brand-mint">ميثيلين بلو</a>
-      <a href="/ar/anti-aging/"        class="text-brand-off/80 hover:text-brand-mint">مكافحة الشيخوخة</a>
-      <a href="/ar/contact/"           class="text-brand-off/80 hover:text-brand-mint">تواصل</a>
-    </nav>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/ar/">O2F <b>LIFE</b></a>
+  <nav class="links"><a href="#how">طريقتي</a><a href="#labs">التحاليل</a><a href="#plan">الباقة</a><a href="#watch">شاهد</a><a href="#faq">أسئلة</a></nav>
+  <a class="btn p s" href="/start/">ابدأ معي</a>
+</div></header>
 
-    <div class="flex items-center gap-3">
-      
-      
-        <a href="/en/" data-lang-switch="en" class="chip hover:border-brand-mint hover:text-brand-mint">EN</a>
-      
-
-      <a href="/ar/plans/" class="btn-primary hidden sm:inline-flex">
-        اشترك الآن
-      </a>
-
-      
-      <button data-menu-btn aria-expanded="false"
-              class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-lg border border-brand-line">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M3 6h18M3 12h18M3 18h18"/>
-        </svg>
-      </button>
+<div class="hero"><div class="wrap">
+  <div class="reveal">
+    <span class="kick">أسامة عمران · مستشار صحة وعافية</span>
+    <h1>جسمك يتغيّر لما الخطة<br>تبدأ من <em>تحاليلك</em></h1>
+    <p class="lead">أكل وتمرين ومكملات مبنية على جسمك وتحاليلك وذوقك، ومتابعة أسبوعية معي لين توصل لهدفك، والواتساب مفتوح لك إذا احتجتني.</p>
+    <div class="cta">
+      <a class="btn p" href="/start/">ابدأ التحول الآن ←</a>
+      <a class="btn g" target="_blank" rel="noopener" href="https://wa.me/201279777609?text=%D9%87%D9%84%D8%A7%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B1%D8%B3%D9%84%20%D9%84%D9%83%20%D8%AA%D8%AD%D8%A7%D9%84%D9%8A%D9%84%D9%8A%20%D8%B9%D8%B4%D8%A7%D9%86%20%D8%AA%D9%82%D8%B1%D8%A3%D9%87%D8%A7">أرسل تحاليلك مجاناً</a>
     </div>
   </div>
-
-  
-  <div data-menu-panel class="hidden md:hidden border-t border-brand-line">
-    <nav class="container-x py-4 grid gap-2 text-sm">
-      <a href="/ar/"                   class="py-2 text-brand-off/80 hover:text-brand-mint">الرئيسية</a>
-      <a href="/ar/about/"             class="py-2 text-brand-off/80 hover:text-brand-mint">عن أسامة</a>
-      <a href="/ar/services/"          class="py-2 text-brand-off/80 hover:text-brand-mint">الخدمات</a>
-      <a href="/ar/plans/"             class="py-2 text-brand-off/80 hover:text-brand-mint">الباقات</a>
-      <a href="/ar/gallery/"           class="py-2 text-brand-off/80 hover:text-brand-mint">المعرض</a>
-      <a href="/ar/blog/"              class="py-2 text-brand-off/80 hover:text-brand-mint">المقالات</a>
-      <a href="/ar/methylene-blue/"    class="py-2 text-brand-off/80 hover:text-brand-mint">ميثيلين بلو</a>
-      <a href="/ar/anti-aging/"        class="py-2 text-brand-off/80 hover:text-brand-mint">مكافحة الشيخوخة</a>
-      <a href="/ar/contact/"           class="py-2 text-brand-off/80 hover:text-brand-mint">تواصل</a>
-    </nav>
+  <div class="photo reveal">
+    <img src="/assets/images/osama-2026.webp" alt="أسامة عمران، مستشار صحة وعافية" width="900" height="1125">
+    <div class="badge"><span>+28 سنة</span>من 1998</div>
   </div>
-</header>
-
-<style>
-  [data-site-header].is-scrolled { box-shadow: 0 6px 20px -10px rgba(0,0,0,.6); }
-</style>
-
-
-  <main class="flex-1">
-    
-<style>
-body:has(.o2f-v2-ar)>header,body:has(.o2f-v2-ar) .site-header,body:has(.o2f-v2-ar) .main-header,body:has(.o2f-v2-ar) .navbar,body:has(.o2f-v2-ar) .chatbot,body:has(.o2f-v2-ar) #chatbot,body:has(.o2f-v2-ar) .chat-widget,body:has(.o2f-v2-ar) .floating-chat,body:has(.o2f-v2-ar) [class*="chatbot"]{display:none!important}
-body:has(.o2f-v2-ar){background:#06110d}
-.o2f-v2-ar{--bg:#06110d;--text:#f7fff7;--muted:rgba(247,255,247,.76);--lime:#a8ff78;--mint:#00d9a3;--blue:#54c8ff;--line:rgba(255,255,255,.22);min-height:100vh;background:transparent;color:var(--text);font-family:Tajawal,Inter,system-ui,sans-serif;position:relative;overflow:hidden;direction:rtl}
-.o2f-v2-ar *{box-sizing:border-box;min-width:0;overflow-wrap:break-word}
-.o2f-bg{position:fixed;inset:-14%;z-index:0;background:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1920&q=65') center top/cover no-repeat;transform:translateY(var(--bg-y,0)) scale(var(--bg-s,1.14));filter:saturate(1.08) contrast(1.05);will-change:transform}
-.o2f-v2-ar:before{content:"";position:fixed;inset:0;z-index:1;background:radial-gradient(circle at 50% 14%,rgba(255,255,255,.15),transparent 25%),linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.42),rgba(0,0,0,.84)),linear-gradient(180deg,rgba(0,0,0,.05),rgba(6,17,13,.96));pointer-events:none}
-.o2f-main{position:relative;z-index:3}
-.dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:30;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(22px);box-shadow:0 22px 70px rgba(0,0,0,.32);direction:rtl}
-.dock a,.dock button{color:#fff;text-decoration:none;font-size:12px;font-weight:900;padding:10px 13px;border-radius:999px;white-space:nowrap;border:0;background:transparent;cursor:pointer;font-family:inherit}
-.dock a.active,.dock a:hover,.dock button:hover{background:rgba(255,255,255,.22)}
-.dock-lang{border:1px solid rgba(255,255,255,.3)!important;border-radius:999px!important;font-size:11px!important;opacity:.85}
-.section{padding:clamp(70px,10vh,120px) clamp(16px,5vw,76px);position:relative}
-.hero{min-height:92vh;display:grid;align-items:center;text-align:center}
-.container{width:min(1220px,100%);margin:0 auto}
-.labs-cta{display:flex;align-items:center;gap:14px;max-width:720px;margin:22px auto 0;padding:16px 18px;border-radius:22px;border:1px solid rgba(168,255,120,.55);background:linear-gradient(135deg,rgba(168,255,120,.20),rgba(0,217,163,.10));color:#fff;text-decoration:none;text-align:right;transition:transform .2s}.labs-cta:hover{transform:translateY(-2px)}.labs-ico{font-size:30px;flex:none}.labs-txt{display:flex;flex-direction:column;gap:4px;flex:1}.labs-txt b{font-size:clamp(16px,2.2vw,20px);font-weight:950}.labs-txt small{color:var(--muted);font-size:14px;line-height:1.5}.labs-go{flex:none;background:var(--lime);color:#06110d;font-weight:950;border-radius:999px;padding:10px 16px;font-size:14px}@media(max-width:720px){.labs-cta{flex-wrap:wrap;justify-content:center;text-align:center}.labs-go{width:100%;text-align:center}}
-.kicker{display:inline-flex;gap:8px;align-items:center;color:var(--lime);font-size:12px;font-weight:950;letter-spacing:.05em;text-transform:uppercase;margin-bottom:14px}
-.kicker:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 20px rgba(168,255,120,.7)}
-h1{font-size:clamp(42px,8vw,104px);line-height:.95;letter-spacing:-.045em;margin:12px auto 18px;max-width:1080px;text-shadow:0 25px 75px rgba(0,0,0,.42)}
-h2{font-size:clamp(32px,5vw,68px);line-height:1;letter-spacing:-.035em;margin:10px 0 16px}
-h3{font-size:clamp(22px,2.1vw,32px);line-height:1.15;margin:0 0 12px}
-p,li,span{color:var(--muted);line-height:1.8}
-.lead{font-size:clamp(16px,1.35vw,20px);max-width:820px;margin:0 auto 24px}
-.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:13px 20px;background:rgba(255,255,255,.13);backdrop-filter:blur(18px);color:#fff;text-decoration:none;font-weight:950;line-height:1.15;text-align:center;min-height:48px}
-.btn.primary{background:linear-gradient(135deg,rgba(168,255,120,.28),rgba(0,217,163,.14))}
-.glass{position:relative;border:1px solid var(--line);border-radius:34px;background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.07));backdrop-filter:blur(24px) saturate(150%);box-shadow:0 28px 85px rgba(0,0,0,.24);overflow:hidden}
-.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
-.journey-card{padding:22px;text-align:right;min-height:170px}
-.num{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:#06110d!important;font-weight:1000;margin-bottom:14px}
-.grid2{display:grid;grid-template-columns:minmax(320px,.9fr) minmax(520px,1.1fr);gap:clamp(22px,5vw,68px);align-items:center}
-.coach-media{display:grid;gap:14px}
-.coach-photo{min-height:600px}
-.coach-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.coach-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,rgba(0,0,0,.65))}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.stats span{min-height:92px;padding:14px 10px;border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.18);text-align:center;font-weight:950;backdrop-filter:blur(16px);display:grid;place-items:center;align-content:center}
-.stats strong{display:block;color:var(--lime);font-size:clamp(26px,3vw,38px);line-height:1;text-shadow:0 0 28px rgba(168,255,120,.35)}
-.stats small{display:block;margin-top:8px;color:rgba(247,255,247,.72);font-size:12px;line-height:1.25}
-.panel{padding:30px}
-.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.chip{padding:9px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);font-size:12px;font-weight:850;color:#fff!important}
-.section-head{text-align:center;max-width:900px;margin:0 auto 28px}
-.tabs-shell{padding:16px}
-.tabs-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:8px;border-radius:999px;background:rgba(255,255,255,.1);margin-bottom:16px}
-.tab-btn{border:0;border-radius:999px;padding:14px;color:#fff;background:transparent;font-weight:950;cursor:pointer;font-family:inherit}
-.tab-btn.active{background:linear-gradient(135deg,rgba(168,255,120,.26),rgba(84,200,255,.18))}
-.tab-panel{display:none;grid-template-columns:1.05fr .95fr;gap:18px}
-.tab-panel.active{display:grid}
-.tab-copy{padding:28px}
-.cards3,.plans,.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.mini{padding:16px;border-radius:20px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15)}
-.mini b{display:block;color:#fff;margin-bottom:6px}
-.visual{position:relative;min-height:500px;display:grid;place-items:center}
-.tab-media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
-.visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.58));pointer-events:none}
-.visual-caption{position:absolute;z-index:2;left:20px;right:20px;bottom:20px;padding:16px;border-radius:20px;background:rgba(0,0,0,.34);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(12px)}
-.steps .glass,.plans .glass{padding:24px}
-.before-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:22px;align-items:center}
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px;min-height:520px}
-.ba-card{position:relative;border-radius:24px;overflow:hidden;background:rgba(255,255,255,.08)}
-.ba-card img{width:100%;height:100%;object-fit:cover}
-.label{position:absolute;top:16px;right:16px;padding:9px 13px;border-radius:999px;background:rgba(0,0,0,.45);font-weight:950}
-.result-list{display:grid;gap:14px}
-.result-card{padding:24px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
-.result-card strong{font-size:54px;color:var(--lime);line-height:1}
-.gallery-grid{display:grid;grid-template-columns:1fr .8fr 1.2fr;grid-auto-rows:190px;gap:14px}
-.gallery-item{border-radius:26px;overflow:hidden;position:relative}
-.gallery-item.big{grid-row:span 2}
-.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease,filter .7s ease}
-.gallery-item:hover img{transform:scale(1.06);filter:brightness(1.12)}
-.gallery-item span{position:absolute;right:14px;bottom:14px;padding:8px 12px;border-radius:999px;background:rgba(0,0,0,.44);color:#fff!important;font-weight:900;font-size:12px}
-.plan{min-height:520px;display:flex;flex-direction:column;gap:12px}
-.plans:has(> .plan:only-child){grid-template-columns:minmax(0,460px);justify-content:center}
-.plan.highlight{background:linear-gradient(145deg,rgba(168,255,120,.22),rgba(255,255,255,.08))}
-.price{font-size:42px;font-weight:1000;color:#fff;letter-spacing:-.04em;line-height:1}
-.price small{font-size:13px;color:var(--muted);font-weight:850}
-.features{padding:0;list-style:none}
-.features li{margin:9px 0;padding-right:14px;position:relative}
-.features li:before{content:"";position:absolute;right:0;top:.75em;width:5px;height:5px;border-radius:50%;background:var(--lime)}
-.plan .btn{margin-top:auto}
-.month-picker{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px;border-radius:18px;background:rgba(255,255,255,.1)}
-.month-picker button{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.08);color:#fff;border-radius:14px;padding:9px 6px;font-weight:950;cursor:pointer}
-.month-picker button.active{background:rgba(168,255,120,.24);border-color:rgba(168,255,120,.55)}
-.gender-tabs{display:flex;justify-content:center;gap:8px;margin:0 0 28px;padding:6px;border-radius:18px;background:rgba(255,255,255,.06);width:fit-content;margin-inline:auto}
-.gender-tab{border:1px solid rgba(255,255,255,.12);background:transparent;color:rgba(255,255,255,.6);border-radius:14px;padding:10px 20px;font-weight:800;cursor:pointer;font-size:14px}
-.gender-tab.active{background:rgba(168,255,120,.24);border-color:rgba(168,255,120,.55);color:#fff}
-.plan.gender-hidden{display:none}
-.plan-note{margin-top:10px;font-size:12px;font-style:italic;opacity:.55;text-align:center}
-.saving{font-size:12px;color:var(--lime)!important;font-weight:900;min-height:18px}
-.marquee{display:grid;gap:16px;overflow:hidden;direction:ltr;padding-block:4px;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.marquee-row{display:flex;align-items:stretch;gap:16px;width:max-content;min-width:200%;will-change:transform;direction:ltr}
-.marquee-row.row-a{animation:moveRight 72s linear infinite;transform:translateX(-50%)}
-.marquee-row.row-b{animation:moveLeft 86s linear infinite;animation-delay:-28s}
-.marquee-row:hover{animation-play-state:paused}
-.coach-grid{grid-template-columns:minmax(520px,1.1fr) minmax(320px,.9fr)}
-.comment-card{flex:0 0 clamp(290px,28vw,380px);width:clamp(290px,28vw,380px);min-height:230px;padding:22px;border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(255,255,255,.07));border:1px solid rgba(255,255,255,.18);box-shadow:0 20px 55px rgba(0,0,0,.22);direction:rtl;text-align:right;overflow:hidden}.comment-card p{direction:auto;text-align:start;overflow-wrap:anywhere;text-wrap:pretty}.comment-card b{overflow-wrap:anywhere;text-wrap:pretty}
-.quote{font-size:34px;color:var(--lime);line-height:1}
-.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(168,255,120,.18);color:#fff!important;font-weight:950;margin-top:14px}
-.final{padding-bottom:160px}
-.faq{display:grid;gap:14px}
-.faq .glass{padding:24px}
-.social-contact-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.v2-footer{padding:28px 0 100px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:rgba(247,255,247,.45);position:relative;z-index:3}
-.v2-footer>.container{display:flex;flex-direction:column;gap:16px}
-.v2-footer-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
-.v2-footer-brand strong{color:#fff;font-size:15px;display:block;margin-bottom:2px}
-.v2-footer-social{display:flex;gap:10px;flex-wrap:wrap}
-.v2-footer-social a{color:rgba(247,255,247,.7);text-decoration:none;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:7px 13px;font-size:12px;transition:.18s}
-.v2-footer-social a:hover{color:#fff;border-color:var(--lime)}
-.v2-footer-social a.wa{background:rgba(37,211,102,.12);border-color:rgba(37,211,102,.3);color:rgba(37,211,102,.9)}
-.v2-footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-top:1px solid rgba(255,255,255,.06);padding-top:14px}
-.v2-footer-bottom a{color:rgba(247,255,247,.45);text-decoration:none;transition:color .18s}
-.v2-footer-bottom a:hover{color:var(--lime)}
-@keyframes moveLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@keyframes moveRight{from{transform:translateX(-50%)}to{transform:translateX(0)}}
-@media(max-width:1050px){.grid2,.tab-panel,.before-wrap{grid-template-columns:1fr}.plans,.steps,.cards3,.detail-grid{grid-template-columns:1fr 1fr}.coach-photo{min-height:520px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-grid{grid-template-columns:1fr 1fr}.dock{bottom:18px!important;top:auto!important}}
-@media(max-width:720px){.section{padding:68px 16px}.hero{min-height:auto;padding-top:92px;padding-bottom:110px}.journey,.plans,.steps,.cards3,.ba,.gallery-grid{grid-template-columns:1fr}.dock{bottom:14px!important;top:auto!important;max-width:calc(100vw - 18px);overflow:visible;justify-content:flex-start}.dock a,.dock button{font-size:11px;padding:9px 10px}.lead{text-align:center}.btns{flex-direction:column}.btn{width:100%}.coach-media{order:-1}.coach-photo{min-height:430px}.stats{grid-template-columns:1fr 1fr}.stats span{min-height:82px}.tabs-nav{grid-template-columns:1fr;border-radius:26px}.visual{min-height:320px;order:-1}.tab-panel.active{display:flex;flex-direction:column}.ba{min-height:auto}.ba-card{min-height:330px}.plans .highlight{order:-1}.result-card{grid-template-columns:1fr}.month-picker{grid-template-columns:1fr 1fr}.marquee{gap:12px;mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}.marquee-row{gap:12px}.marquee-row.row-a{animation-duration:82s}.marquee-row.row-b{animation-duration:96s}.comment-card{flex-basis:min(78vw,300px);width:min(78vw,300px);min-height:210px}.gallery-item,.gallery-item.big{grid-row:auto;height:260px}h1{font-size:clamp(42px,13vw,66px)}.v2-footer{flex-direction:column;text-align:center;gap:10px}}
-.offer-strip{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;position:relative;z-index:5;margin:0 auto;padding:10px 16px;background:linear-gradient(90deg,#a8ff78,#00d9a3);color:#06110d;text-decoration:none;font-weight:950;font-size:clamp(13px,1.6vw,16px);text-align:center}.offer-strip b{background:#06110d;color:#a8ff78;border-radius:999px;padding:3px 10px;font-size:12px}.offer-strip span{color:#06110d}
-</style>
-
-<div class="o2f-bg" id="o2fBg"></div>
-
-<div class="o2f-v2-ar" id="o2fV2Ar">
-
-  <nav class="dock">
-    <a href="#hero" class="active">الرئيسية</a>
-    <a href="#coach">أسامة</a>
-    <a href="#programs">البرامج</a>
-    <a href="/start/" style="background:var(--lime);color:#06110d;font-weight:900">سجّل الآن ✍️</a>
-    <a href="#plans">الباقات</a>
-    <a href="/en/" class="dock-lang">EN</a>
-    <a href="https://wa.me/+201279777609" class="dock-lang">WA ↗</a>
-  </nav>
-
-  <main class="o2f-main">
-
-    
-    
-    <a class="offer-strip" id="offerStrip" href="#plans" data-track="offer-strip">
-      <b>عرض لين ٣٠ نوفمبر</b><span>🎁 اشترك ٣ شهور، والشهر الرابع هدية</span><span>←</span>
-    </a>
-    <script>(function(){var e=document.getElementById('offerStrip');if(e&&Date.now()>new Date('2026-11-30T23:59:59+02:00').getTime())e.remove();})();</script>
-    
-
-    
-    <section class="section hero" id="hero">
-      <div class="container">
-        <span class="kicker">أسامة عمران · مستشار صحة وعافية</span>
-        <h1>حوّل جسمك بنظام واضح ومتابعة حقيقية.</h1>
-        <p class="lead">كوتشينج شخصي يجمع بين التدريب، التغذية، التوجيه الصحي، والمتابعة العملية — مبني على جسمك، أسلوب حياتك، وهدفك.</p>
-        <div class="btns">
-          <a class="btn primary" href="/start/">ابدأ التحول الآن</a>
-          <a class="btn" href="#programs">استكشف البرامج</a>
-        </div>
-        
-        <a class="labs-cta glass" data-track="hero-labs" href="https://wa.me/201279777609?text=%D9%87%D9%84%D8%A7%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B1%D8%B3%D9%84%20%D9%84%D9%83%20%D8%AA%D8%AD%D8%A7%D9%84%D9%8A%D9%84%D9%8A%20%D8%B9%D8%B4%D8%A7%D9%86%20%D8%AA%D9%82%D8%B1%D8%A3%D9%87%D8%A7%20%D9%88%D8%AA%D9%82%D9%88%D9%84%20%D9%84%D9%8A%20%D9%88%D8%B4%20%D9%8A%D9%86%D8%A7%D8%B3%D8%A8%20%D8%AC%D8%B3%D9%85%D9%8A" target="_blank" rel="noopener">
-          <span class="labs-ico" aria-hidden="true">🧪</span>
-          <span class="labs-txt"><b>أقرأ لك تحاليلك ببلاش</b><small>أرسل لي تحاليلك على الواتساب، وأقول لك وش يحتاج جسمك قبل ما تبدأ.</small></span>
-          <span class="labs-go">أرسل تحاليلك ←</span>
-        </a>
-        <div class="journey">
-          
-          <article class="glass journey-card">
-            <span class="num">1</span>
-            <b>اختار هدفك</b>
-            <p>تحول شامل، مكافحة الشيخوخة، أو تثقيف عن الميثيلين بلو.</p>
-          </article>
-          
-          <article class="glass journey-card">
-            <span class="num">2</span>
-            <b>استلم خطة واضحة</b>
-            <p>التدريب والتغذية ونمط الحياة والمتابعة في مسار واحد.</p>
-          </article>
-          
-          <article class="glass journey-card">
-            <span class="num">3</span>
-            <b>ابدأ بدعم مستمر</b>
-            <p>خطوات واضحة وتوجيه عملي بدل العشوائية والتجربة والخطأ.</p>
-          </article>
-          
-        </div>
-      </div>
-    </section>
-
-    
-    <section class="section" id="coach">
-      <div class="grid2 coach-grid container">
-        <article class="panel glass">
-          <span class="kicker">من هو أسامة عمران؟</span>
-          <h2>مستشار الصحة والعافية وراء نظام O2F.</h2>
-          <p>أسامة عمران يركز على التحول البدني من خلال نظام متصل يجمع التدريب، التغذية، التوجيه الصحي، والمتابعة العملية. الهدف هو الوضوح والاستمرارية والنتائج الواقعية.</p>
-          <div class="chips">
-            
-            <span class="chip">خطط مخصصة</span>
-            
-            <span class="chip">تدريب + تغذية</span>
-            
-            <span class="chip">متابعة</span>
-            
-            <span class="chip">عادات مستدامة</span>
-            
-          </div>
-          <a class="btn primary" href="#programs" style="margin-top:18px">شوف النظام</a>
-        </article>
-        <div class="coach-media">
-          <div class="coach-photo glass">
-            <img src="/assets/images/hero.jpeg" alt="أسامة عمران">
-          </div>
-          <div class="stats">
-            <span><strong>28+</strong><small>سنة · من 1998</small></span>
-            <span><strong>1000+</strong><small>عميل</small></span>
-            <span><strong>100%</strong><small>مخصص</small></span>
-            <span><strong>24/7</strong><small>دعم</small></span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    
-    <section class="section" id="programs">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">اختار مسارك</span>
-          <h2>كل اللي تحتاجه داخل باقة التحول الشامل.</h2>
-          <p>اضغط على كل برنامج وشوف لمين مناسب، وايش فيه، وايش تتوقع من المتابعة.</p>
-        </div>
-        <div class="tabs-shell glass">
-          <div class="tabs-nav">
-            
-            <button class="tab-btn active" data-tab="training" type="button">التحول الشامل</button>
-            
-            <button class="tab-btn" data-tab="blue" type="button">ميثيلين بلو</button>
-            
-            <button class="tab-btn" data-tab="anti" type="button">مكافحة الشيخوخة</button>
-            
-          </div>
-          
-          <article class="tab-panel active" id="tab-training">
-            <div class="tab-copy glass">
-              <span class="kicker">تحول واضح</span>
-              <h3>التحول الشامل</h3>
-              <p>مسار منظم يجمع التدريب والتغذية والمتابعة لتحقيق تحول بدني ملموس.</p>
-              <div class="cards3">
-                
-                <div class="mini"><b>مناسب لمين؟</b><span>للمبتدئين، واللي راجعين للتمرين، أو اللي يحتاج نظام واضح.</span></div>
-                
-                <div class="mini"><b>يشمل</b><span>خطة تدريب، توجيه تغذية، متابعة أسبوعية، وتعديلات.</span></div>
-                
-                <div class="mini"><b>أمثلة أهداف</b><span>خسارة دهون، زيادة عضل، إعادة تشكيل الجسم، قوة، وانضباط.</span></div>
-                
-              </div>
-              
-              
-            </div>
-            <div class="visual glass">
-              <img class="tab-media" src="/assets/images/coach-pose-correction.jpg" style="object-position:center 35%" alt="التحول الشامل">
-              <div class="visual-caption"><b>حركة وانضباط</b></div>
-            </div>
-          </article>
-          
-          <article class="tab-panel" id="tab-blue">
-            <div class="tab-copy glass">
-              <span class="kicker">طاقة وتركيز</span>
-              <h3>بتعاني من قلة تركيز؟ حاسس بخمول وتعب طول اليوم؟</h3>
-              <p>الميثيلين بلو يساعد خلاياك تنتج طاقة أفضل: تركيز أعلى، صفاء ذهن، ونشاط طول اليوم. أنا أستخدمه بنفسي من أكثر من 5 سنين، وعملائي شافوا الفرق.</p>
-              <div class="cards3">
-                
-                <div class="mini"><b>تستلم</b><span>عبوة 50 مل بتركيز 1% ونقاوة طبية، مع طريقة الاستخدام بالتفصيل، ومتابعة معي على الواتساب.</span></div>
-                
-                <div class="mini"><b>السعر</b><span class="geo-text" data-int="50 دولار، شامل طريقة الاستخدام." data-eg="2000 جنيه، شامل طريقة الاستخدام.">50 دولار، شامل طريقة الاستخدام.</span></div>
-                
-                <div class="mini"><b>تنبيه مهم</b><span>ممنوع مع مضادات الاكتئاب، ونقص إنزيم G6PD، والحمل والرضاعة.</span></div>
-                
-              </div>
-              <a class="btn primary" style="margin-top:18px;display:inline-flex" href="https://wa.me/201279777609?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%83%D9%88%D8%AA%D8%B4%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D9%85%D9%8A%D8%AB%D9%8A%D9%84%D9%8A%D9%86%20%D8%A8%D9%84%D9%88%20%D9%85%D8%B9%20%D8%B7%D8%B1%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85" target="_blank" rel="noopener">اطلب الآن على الواتساب</a>
-              <article class="igq mb"><div class="igq-head"><span class="igq-av">O</span><div class="igq-who"><b>Om Jodi</b><span>@donyaalbalon · من تعليقات إنستجرام</span></div></div><p>رح اتكلم عن تجربتي بأختصار هذا الشي انا القيت عليه السحر الازرق النتايج اللي شفتها بنفس من استخدامه شي ماتوقعته مزاجي تحسن نشاطي زاد تركيزي صار افضل بشرتي صراحه روعة الازرق اصبحت عندي جزء لايتجزأ ومستمره عليه شكراً كابتن اسامه من كل قلبي ❤️ كل الدعم والتوفيق 🤍</p></article><article class="igq mb"><div class="igq-head"><span class="igq-av">C</span><div class="igq-who"><b>coach meme</b><span>@omranmeme2532021 · من تعليقات إنستجرام</span></div></div><p>انا تجربتي في الميثلين الازرق أخذت ٩ نقط لحد مابدأ أشعر في نشاط بالتمرين وشعور بالسعاده وتغير في المزاج للأفضل شكرا&quot; كابتن أسامة كان معايه في نصايحه ليه عن الميثلين ❤️</p></article>
-            </div>
-            <div class="visual glass">
-              <img class="tab-media" src="/assets/images/methylene-blue-genuva.jpg" style="object-position:center 55%" alt="بتعاني من قلة تركيز؟ حاسس بخمول وتعب طول اليوم؟">
-              <div class="visual-caption"><b>المنتج + طريقة الاستخدام</b></div>
-            </div>
-          </article>
-          
-          <article class="tab-panel" id="tab-anti">
-            <div class="tab-copy glass">
-              <span class="kicker">حيوية طويلة المدى</span>
-              <h3>مناهضة الشيخوخة والحيوية طويلة الأمد</h3>
-              <p>مسار يركز على التعافي، الحيوية، العادات المستدامة، وتحسين الأداء اليومي.</p>
-              <div class="cards3">
-                
-                <div class="mini"><b>مناسب لمين؟</b><span>للي حاب طاقة أفضل وتعافي أحسن وروتين صحي.</span></div>
-                
-                <div class="mini"><b>يشمل</b><span>تقييم نمط الحياة، توجيه التعافي، دعم التغذية، والمتابعة.</span></div>
-                
-                <div class="mini"><b>النتيجة</b><span>روتين أوضح يدعم الاستمرارية والحيوية.</span></div>
-                
-              </div>
-              
-              
-            </div>
-            <div class="visual glass">
-              <img class="tab-media" src="/assets/images/osama.jpeg" style="object-position:center 30%" alt="مناهضة الشيخوخة والحيوية طويلة الأمد">
-              <div class="visual-caption"><b>استمرارية وحيوية</b></div>
-            </div>
-          </article>
-          
-        </div>
-      </div>
-    </section>
-
-    
-    
-    
-    <section class="section" id="gallery">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">المعرض</span>
-          <h2>لحظات تدريب، صحة، وتحول.</h2>
-          <p>قسم بصري لصور البرامج، تقدم العملاء، لقطات التمرين، ولحظات المدرب.</p>
-        </div>
-        
-        <div class="gallery-grid">
-          <figure class="gallery-item big glass"><img src="/assets/images/gallery-home-coaching.webp" alt="تدريب"><span>تدريب</span></figure>
-          <figure class="gallery-item glass"><img src="https://images.unsplash.com/photo-1494390248081-4e521a5940db?auto=format&fit=crop&w=900&q=85" alt="تغذية"><span>تغذية</span></figure>
-          <figure class="gallery-item glass"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85" alt="تقدم"><span>تقدم</span></figure>
-          <figure class="gallery-item glass"><img src="/assets/images/gallery-home-recovery.webp" alt="تعافي"><span>تعافي</span></figure>
-          <figure class="gallery-item big glass"><img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=900&q=85" alt="تحول"><span>تحول</span></figure>
-        </div>
-        
-      </div>
-    </section>
-
-    
-    <section class="section" id="plans">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">الباقة</span>
-          <h2>باقة التحول الشامل</h2>
-          <p>باقة وحدة فيها كل شي. اختار المدة وشوف السعر.</p>
-        </div>
-        
-        <div class="plans">
-          
-          <article class="glass plan highlight"
-                    data-plan="transformation" data-price="100" data-gender="male"
-                    data-fixed-currency=""
-                    data-eg-m1="2400" data-eg-m3="6480" data-eg-m6="11520"
-                    data-gulf-m1="100" data-gulf-m3="250" data-gulf-m6="450"
-                    data-int-m1="100" data-int-m3="250" data-int-m6="450">
-            <span class="kicker">ايش تستلم معي</span>
-            <h3>باقة التحول الشامل</h3>
-            <div class="price" dir="ltr"><span class="plan-price">$100</span> <small class="plan-currency">/ شهر</small></div>
-            <div class="month-picker" dir="ltr">
-              <button type="button" data-months="1">1M</button>
-              <button type="button" class="active" data-months="3">3M</button>
-              <button type="button" data-months="6">6M</button>
-            </div>
-            <span class="saving">الإجمالي: $250</span>
-            <p>أنا معك في الأكل والتمرين والمكملات، خطوة خطوة لين توصل لهدفك.</p>
-            <ul class="features">
-              
-              <li>خطة أكل بالجرام على ذوقك وتحاليلك</li>
-              
-              <li>جدول تمرين بفيديو لكل تمرين</li>
-              
-              <li>جدول مكملات وأعشاب بمواعيدها</li>
-              
-              <li>دليل مشروبات طبيعية</li>
-              
-              <li>متابعة يومية معي على واتساب</li>
-              
-              <li>تقرير أسبوعي وتعديل الخطة على حسب تقدمك</li>
-              
-              <li>قراءة تحاليلك ومتابعتها</li>
-              
-            </ul>
-            <a class="btn primary plan-wa" target="_blank" rel="noopener" data-plan-name="باقة التحول الشامل"
-               href="https://wa.me/201279777609?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%83%D9%88%D8%AA%D8%B4%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84%20(3%20%D8%B4%D9%87%D9%88%D8%B1)">اشترك الآن على واتساب</a>
-            
-          </article>
-          
-        </div>
-        <a class="glass" href="/start/" style="display:block;margin-top:22px;padding:20px 24px;text-align:center;text-decoration:none;color:#fff;font-weight:800">أول مرة معانا؟ عبّي <span style="color:var(--lime)">استمارة البداية</span> (٦ دقايق) وأنا أفصّل لك البرنامج ←</a>
-      </div>
-    </section>
-
-    
-    <section class="section" id="stories">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">آراء العملاء</span>
-          <h2>تجارب واقعية بحركة مستمرة.</h2>
-        </div>
-        <div class="marquee">
-          <div class="marquee-row row-a">
-            
-            
-              
-                
-              
-            
-              
-                
-              
-            
-              
-                
-              
-            
-              
-                
-              
-            
-              
-                
-              
-            
-              
-                
-              
-            
-            
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>The follow-up made the difference. I finally understood how to eat without feeling restricted.</p>
-              <span class="avatar">M</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Mariam A.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Transformation Plan</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>أكتر حاجة عجبتني إن الخطة كانت واقعية ومش حرمان. المتابعة خلتني أكمل بدل ما أوقف بعد أسبوعين.</p>
-              <span class="avatar">أ</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">أحمد م.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">خسارة وزن</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>Simple, clear, and personalized. The plan fit my work schedule and helped me stay consistent.</p>
-              <span class="avatar">N</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Noura K.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Nutrition Coaching</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>حسيت إن البرنامج مركز على الطاقة والنوم والعادات مش بس الوزن. ده فرق معايا جدًا.</p>
-              <span class="avatar">س</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">سارة ع.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">مكافحة الشيخوخة</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>The training plan was realistic. I could follow it at the gym without overcomplicating everything.</p>
-              <span class="avatar">O</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Omar H.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Strength Training</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>كنت محتاجة حد يعدل الخطة معايا حسب النتيجة، مش جدول ثابت وخلاص. التجربة كانت منظمة جدًا.</p>
-              <span class="avatar">ل</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">ليلى ك.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">متابعة وتغذية</span>
-            </article>
-            
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>The follow-up made the difference. I finally understood how to eat without feeling restricted.</p>
-              <span class="avatar">M</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Mariam A.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Transformation Plan</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>أكتر حاجة عجبتني إن الخطة كانت واقعية ومش حرمان. المتابعة خلتني أكمل بدل ما أوقف بعد أسبوعين.</p>
-              <span class="avatar">أ</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">أحمد م.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">خسارة وزن</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>Simple, clear, and personalized. The plan fit my work schedule and helped me stay consistent.</p>
-              <span class="avatar">N</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Noura K.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Nutrition Coaching</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>حسيت إن البرنامج مركز على الطاقة والنوم والعادات مش بس الوزن. ده فرق معايا جدًا.</p>
-              <span class="avatar">س</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">سارة ع.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">مكافحة الشيخوخة</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>The training plan was realistic. I could follow it at the gym without overcomplicating everything.</p>
-              <span class="avatar">O</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Omar H.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Strength Training</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>كنت محتاجة حد يعدل الخطة معايا حسب النتيجة، مش جدول ثابت وخلاص. التجربة كانت منظمة جدًا.</p>
-              <span class="avatar">ل</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">ليلى ك.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">متابعة وتغذية</span>
-            </article>
-            
-          </div>
-          <div class="marquee-row row-b">
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>كنت محتاجة حد يعدل الخطة معايا حسب النتيجة، مش جدول ثابت وخلاص. التجربة كانت منظمة جدًا.</p>
-              <span class="avatar">ل</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">ليلى ك.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">متابعة وتغذية</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>The training plan was realistic. I could follow it at the gym without overcomplicating everything.</p>
-              <span class="avatar">O</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Omar H.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Strength Training</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>حسيت إن البرنامج مركز على الطاقة والنوم والعادات مش بس الوزن. ده فرق معايا جدًا.</p>
-              <span class="avatar">س</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">سارة ع.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">مكافحة الشيخوخة</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>Simple, clear, and personalized. The plan fit my work schedule and helped me stay consistent.</p>
-              <span class="avatar">N</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Noura K.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Nutrition Coaching</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>أكتر حاجة عجبتني إن الخطة كانت واقعية ومش حرمان. المتابعة خلتني أكمل بدل ما أوقف بعد أسبوعين.</p>
-              <span class="avatar">أ</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">أحمد م.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">خسارة وزن</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>The follow-up made the difference. I finally understood how to eat without feeling restricted.</p>
-              <span class="avatar">M</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Mariam A.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Transformation Plan</span>
-            </article>
-            
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>كنت محتاجة حد يعدل الخطة معايا حسب النتيجة، مش جدول ثابت وخلاص. التجربة كانت منظمة جدًا.</p>
-              <span class="avatar">ل</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">ليلى ك.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">متابعة وتغذية</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>The training plan was realistic. I could follow it at the gym without overcomplicating everything.</p>
-              <span class="avatar">O</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Omar H.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Strength Training</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>حسيت إن البرنامج مركز على الطاقة والنوم والعادات مش بس الوزن. ده فرق معايا جدًا.</p>
-              <span class="avatar">س</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">سارة ع.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">مكافحة الشيخوخة</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>Simple, clear, and personalized. The plan fit my work schedule and helped me stay consistent.</p>
-              <span class="avatar">N</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Noura K.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Nutrition Coaching</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>أكتر حاجة عجبتني إن الخطة كانت واقعية ومش حرمان. المتابعة خلتني أكمل بدل ما أوقف بعد أسبوعين.</p>
-              <span class="avatar">أ</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">أحمد م.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">خسارة وزن</span>
-            </article>
-            
-            <article class="comment-card">
-              <div class="quote">"</div>
-              <p>The follow-up made the difference. I finally understood how to eat without feeling restricted.</p>
-              <span class="avatar">M</span>
-              <span class="comment-name" style="display:block;color:#fff;font-weight:900;font-size:14px;margin-top:6px">Mariam A.</span>
-              <span class="comment-service" style="color:var(--lime);font-size:12px;font-weight:800">Transformation Plan</span>
-            </article>
-            
-          </div>
-        </div>
-      </div>
-    </section>
-
-    
-<style>
-.igq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.igq{padding:22px;border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(255,255,255,.07));border:1px solid rgba(255,255,255,.18);box-shadow:0 20px 55px rgba(0,0,0,.22);direction:rtl;text-align:right}
-.igq-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
-.igq-av{flex:0 0 42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#fff;background:linear-gradient(135deg,#f9ce34,#ee2a7b,#6228d7)}
-.igq-who b{display:block;color:#fff;font-size:15px}
-.igq-who span{color:var(--muted);font-size:12px;direction:ltr;display:inline-block}
-.igq p{margin:0;color:#fff;line-height:1.8;font-size:15px;direction:rtl;text-align:right;overflow-wrap:anywhere}
-.igq a.igq-link{display:inline-block;margin-top:12px;color:var(--lime);font-size:12px;font-weight:800;text-decoration:none}
-.igq.mb{margin-top:18px}
-@media(max-width:720px){.igq-grid{grid-template-columns:1fr}}
-</style>
-<section class="section" id="ig-stories">
-  <div class="container">
-    <div class="section-head">
-      <span class="kicker">من تعليقات إنستجرام</span>
-      <h2>كلامهم تحت الريلز، بدون تعديل.</h2>
-    </div>
-    <div class="igq-grid">
-      
-      <article class="igq">
-        <div class="igq-head">
-          <span class="igq-av">H</span>
-          <div class="igq-who"><b>Haifa Aydieh</b><span>@haifaaydieh</span></div>
-        </div>
-        <p>ألف ألف ألف ألف شكر لمدربي الرائع أسامة 🌷 صدق من قال عنك أسطورة 👌🏽 صراحة ما كنت أتخيل إني أوصل لهالنتائج، لكن بفضل الله ثم دعمك وتشجيعك المستمر، قدرت أحقق هدف كنت أشوفه بعيد. شكراً على صبرك، على تحفيزك، وعلى خططك اللي كانت دائمًا تناسبني وتخليني أستمر بدون ملل. فخورة ومبسوطة جداً جداً بالتغيير وبوصولي للوزن المطلوب والأجمل إنك كنت جزء كبير منه. يعطيك العافية يا كوتش 💪🏼👏🏼🌷💕</p>
-        <a class="igq-link" href="https://www.instagram.com/reel/DLQP8qYMiHd/" target="_blank" rel="noopener">شوف التعليق على إنستجرام ↗</a>
-      </article>
-      
-      <article class="igq">
-        <div class="igq-head">
-          <span class="igq-av">A</span>
-          <div class="igq-who"><b>Ahmed M. Haridi</b><span>@a.haridi</span></div>
-        </div>
-        <p>كل الاحترام والتقدير للكابتن أسامة 👏💪 احترافية في الشغل، وخبرة واضحة في التمرين والتغذية، ومتابعة مستمرة واهتمام بكل التفاصيل. الأهم إنك بتتعامل بعلم وفهم، وبتحرص إن كل شخص يوصل لهدفه بالطريقة الصحيحة. ربنا يوفقك دايمًا يا كابتن، وتستاهل كل خير.</p>
-        <a class="igq-link" href="https://www.instagram.com/reel/DLQP8qYMiHd/" target="_blank" rel="noopener">شوف التعليق على إنستجرام ↗</a>
-      </article>
-      
-      <article class="igq">
-        <div class="igq-head">
-          <span class="igq-av">S</span>
-          <div class="igq-who"><b>salwat8alby</b><span>@salwat8alby</span></div>
-        </div>
-        <p>شهادتي مجروحه فيك ياكابتن اسامه اكثر شخص استفدت معاه بالتدريب كنت اتوقع ان تمارين اليوتيوب حتساعدني بس لا .. لمن تكون تحت اشراف مدرب محترف الوضع مختلف تماماً شكرا كابتن أسامه 🙏🤍</p>
-        <a class="igq-link" href="https://www.instagram.com/reel/Dbdt4x7I29C/" target="_blank" rel="noopener">شوف التعليق على إنستجرام ↗</a>
-      </article>
-      
-      <article class="igq">
-        <div class="igq-head">
-          <span class="igq-av">M</span>
-          <div class="igq-who"><b>Mayyas</b><span>@mayyas.aj</span></div>
-        </div>
-        <p>وقتك الغالي بيغير صحتنا يلي غالية علينا اشكرا من قلب على وقتك يلي بتعلمنا فيه عن اهمية صحتنا وتغذيتنا يلي نحنا جاهلين فيها تفاصيل بتفرق معانا كتير وبتغيرنا لمكان افضل والله افضل شخص ساعدنا انغير حياتنا للافضل 💞💞💞</p>
-        <a class="igq-link" href="https://www.instagram.com/reel/Dbdt4x7I29C/" target="_blank" rel="noopener">شوف التعليق على إنستجرام ↗</a>
-      </article>
-      
-    </div>
-  </div>
-</section>
-
-
-    
-    <section class="section final" id="contact">
-      <div class="container grid2">
-        <article class="glass panel">
-          <span class="kicker">ابدأ الآن</span>
-          <h2>جاهز تبدأ تحولك؟</h2>
-          <p>ابدأ بالخطوة الأولى، وأنا أوجهك للمسار الأنسب حسب هدفك وحالتك.</p>
-          <div class="social-contact-links">
-            <a class="btn primary" href="https://wa.me/+201279777609" target="_blank" rel="noopener">واتساب ↗</a>
-            <a class="btn" href="https://www.instagram.com/osama.fit/" target="_blank" rel="noopener">Instagram</a>
-            <a class="btn" href="https://www.facebook.com/O2fmax/" target="_blank" rel="noopener">Facebook</a>
-            <a class="btn" href="/start/">ابدأ الآن</a>
-          </div>
-        </article>
-        <div class="faq">
-          
-          <article class="glass" style="padding:24px">
-            <h3>هل هو تدريب فقط؟</h3>
-            <p>لا. النظام يربط التدريب والتغذية والتوجيه الصحي والمتابعة.</p>
-          </article>
-          
-          <article class="glass" style="padding:24px">
-            <h3>مو عارف من وين تبدأ؟</h3>
-            <p>أرسل لي هدفك ومستواك الحالي وأوجهك للمسار المناسب.</p>
-          </article>
-          
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="v2-footer">
-    <div class="container">
-    <div class="v2-footer-top">
-      <div class="v2-footer-brand">
-        <strong>O2F life</strong>
-        <span>أسامة عمران · مستشار صحة وعافية</span>
-      </div>
-      <nav class="v2-footer-social">
-        <a class="wa" href="https://wa.me/+201279777609" target="_blank" rel="noopener">واتساب ↗</a>
-        <a href="https://www.instagram.com/osama.fit/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.facebook.com/O2fmax/" target="_blank" rel="noopener">Facebook</a>
-        <a href="https://www.youtube.com/channel/UCSod-kY0CKaJmNaWcD0hVNg" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.tiktok.com/@osama.fit" target="_blank" rel="noopener">TikTok</a>
-      </nav>
-    </div>
-    <div class="v2-footer-bottom">
-      <span>© 2026 O2F life. جميع الحقوق محفوظة.</span>
-      <nav style="display:flex;gap:14px;flex-wrap:wrap">
-        <a href="/studio/" style="color:var(--mint)">ستوديو الريلز للعيادات</a>
-        <a href="/sleep/">حاسبة النوم</a>
-        <a href="/ar/privacy/">الخصوصية</a>
-        <a href="/ar/terms/">الشروط</a>
-        <a href="/en/" style="color:var(--mint)">EN</a>
-      </nav>
-    </div>
-    </div>
-  </footer>
-
 </div>
+<div class="wrap s"><div class="strip reveal">
+  <div><b>من 1998</b><span>خبرة في التدريب والتغذية</span></div>
+  <div><b>تحاليلك</b><span>أساس الخطة</span></div>
+  <div><b>الواتساب</b><span>مفتوح لك إذا احتجتني</span></div>
+  <div><b>أسبوعياً</b><span>تقرير وتعديل الخطة</span></div>
+</div></div></div>
+
+<section id="how" class="alt"><div class="wrap">
+  <div class="sh reveal"><span class="kick">طريقتي</span><h2>التشخيص أول، بعدها الخطة</h2><p>ما أعطيك جدول جاهز. أفهم جسمك أول، وبعدها نبني خطة تمشي معك.</p></div>
+  <div class="steps">
+    <div class="step reveal"><div class="n">١</div><h3>نفهم جسمك</h3><p>استمارة البداية (٦ دقايق) + تحاليلك + هدفك وروتينك اليومي.</p></div>
+    <div class="step reveal"><div class="n">٢</div><h3>خطة على مقاسك</h3><p>أكل بالجرام على ذوقك، تمرين بفيديو لكل حركة، ومكملات بمواعيدها.</p></div>
+    <div class="step reveal"><div class="n">٣</div><h3>متابعة وتعديل</h3><p>تقرير كل أسبوع، وأعدّل الخطة على حسب تقدمك وتحاليلك.</p></div>
+  </div>
+</div></section>
+
+<section id="labs"><div class="wrap"><div class="labs reveal">
+  <div>
+    <span class="kick">مجاناً</span>
+    <h2 style="margin:14px 0">عندك تحاليل وما تدري وش معناها؟</h2>
+    <p style="color:var(--muted);margin-bottom:22px">أرسلها لي على الواتساب، وأقرأها لك وأقول لك وش يناسب جسمك.</p>
+    <a class="btn p" target="_blank" rel="noopener" href="https://wa.me/201279777609?text=%D9%87%D9%84%D8%A7%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B1%D8%B3%D9%84%20%D9%84%D9%83%20%D8%AA%D8%AD%D8%A7%D9%84%D9%8A%D9%84%D9%8A%20%D8%B9%D8%B4%D8%A7%D9%86%20%D8%AA%D9%82%D8%B1%D8%A3%D9%87%D8%A7">أرسل تحاليلك ←</a>
+  </div>
+  <ul>
+    <li><b>فيتامين D والكالسيوم:</b> هل الرقم صح وهل الجرعة مناسبة؟</li>
+    <li><b>الحديد والأنيميا:</b> مخزونك من الحديد مو بس الهيموجلوبين</li>
+    <li><b>الهرمونات والغدة:</b> قراءة الأرقام في وقتها الصح</li>
+    <li><b>الكبد والكلى والدهون:</b> وش الطبيعي ووش يحتاج انتباه</li>
+  </ul>
+</div></div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="sh reveal"><span class="kick">وش تستلم معي</span><h2>كل اللي تحتاجه في مكان واحد</h2></div>
+  <div class="feat"><div class="reveal"><i>🍽️</i>خطة أكل بالجرام على ذوقك وتحاليلك</div><div class="reveal"><i>🏋️</i>جدول تمرين بفيديو لكل تمرين</div><div class="reveal"><i>💊</i>جدول مكملات وأعشاب بمواعيدها</div><div class="reveal"><i>🥤</i>دليل مشروبات طبيعية</div><div class="reveal"><i>💬</i>متابعة أسبوعية معي، والواتساب مفتوح لك إذا احتجتني</div><div class="reveal"><i>📊</i>تقرير أسبوعي وتعديل الخطة على حسب تقدمك</div><div class="reveal"><i>🧪</i>قراءة تحاليلك ومتابعتها</div>
+  </div>
+</div></section>
+
+<section id="plan"><div class="wrap">
+  <div class="sh reveal"><span class="kick">الباقة</span><h2>باقة التحول الشامل</h2><p>أنا معك في الأكل والتمرين والمكملات، خطوة خطوة لين توصل لهدفك.</p></div>
+  <div class="price reveal">
+    <div class="tabs" id="dur"><button data-d="m1">شهر</button><button data-d="m3" class="on">٣ شهور</button><button data-d="m6">٦ شهور</button></div>
+    <div class="amt"><span id="amt">250</span> <small id="cur">دولار</small></div>
+    <div class="per" id="per">للـ٣ شهور</div>
+    <ul><li>خطة أكل بالجرام على ذوقك وتحاليلك</li><li>جدول تمرين بفيديو لكل تمرين</li><li>جدول مكملات وأعشاب بمواعيدها</li><li>دليل مشروبات طبيعية</li><li>متابعة أسبوعية معي، والواتساب مفتوح لك إذا احتجتني</li><li>تقرير أسبوعي وتعديل الخطة على حسب تقدمك</li><li>قراءة تحاليلك ومتابعتها</li></ul>
+    <a class="btn p" id="buy" target="_blank" rel="noopener" href="https://wa.me/201279777609?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%83%D9%88%D8%AA%D8%B4%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84">اشترك على الواتساب ←</a>
+    <p style="margin-top:16px"><a href="/start/" style="color:var(--aqua);font-weight:700">أول مرة معانا؟ عبّي استمارة البداية ←</a></p>
+  </div>
+</div></section>
+
+<section id="watch" class="alt"><div class="wrap">
+  <div class="sh reveal"><span class="kick">شاهد</span><h2>أشرح لك الصحة بالأرقام والمصادر</h2><p>حلقات طويلة على يوتيوب، كل معلومة فيها مصدرها.</p></div>
+  <div class="yt">
+    <a class="reveal" href="https://youtu.be/KmNcwFVSCgs" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/KmNcwFVSCgs/maxresdefault.jpg" alt="" loading="lazy"><div>تحاليلك تكذب عليك؟ ٦ أرقام تنفهم غلط</div></a>
+    <a class="reveal" href="https://www.youtube.com/channel/UCSod-kY0CKaJmNaWcD0hVNg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/0L2LxyK-H6I/maxresdefault.jpg" alt="" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/KmNcwFVSCgs/hqdefault.jpg'"><div>فيتامين D تاخذه غلط؟ (السبت ١٢ ديسمبر)</div></a>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:820px">
+  <div class="sh reveal"><span class="kick">أسئلة</span><h2>قبل ما تبدأ</h2></div>
+  <details class="reveal"><summary>لازم أسوي تحاليل قبل ما أبدأ؟</summary><p>مو شرط تبدأ فيها، بس لو عندك تحاليل الخطة تطلع أدق. وإذا ما عندك أقول لك وش تحلل.</p></details>
+  <details class="reveal"><summary>هل الأكل صعب أو غالي؟</summary><p>لا. الخطة على ذوقك ومن الأكل اللي تحبه، بالجرام، ومع يوم مرن في الأسبوع.</p></details>
+  <details class="reveal"><summary>أنا مبتدئ ولا أعرف أتمرن</summary><p>كل تمرين في جدولك له فيديو يوضح الحركة، وتقدر تسألني أي وقت على الواتساب.</p></details>
+  <details class="reveal"><summary>كيف تكون المتابعة؟</summary><p>متابعة أسبوعية: تقرير كل أسبوع أعدّل فيه الخطة على حسب تقدمك. وإذا احتجتني في أي وقت، كلمني على الواتساب.</p></details>
+</div></section>
+
+<div class="final"><div class="wrap reveal">
+  <h2>جاهز تبدأ؟</h2>
+  <p style="color:var(--muted);margin:14px auto 26px;max-width:560px">الخطوة الأولى ٦ دقايق: عبّي استمارة البداية، وأنا أفصّل لك البرنامج.</p>
+  <div class="cta" style="justify-content:center"><a class="btn p" href="/start/">ابدأ الآن ←</a><a class="btn g" target="_blank" rel="noopener" href="https://wa.me/201279777609">كلمني على الواتساب</a></div>
+</div></div>
+
+<footer><div class="wrap">
+  <span>© 2026 O2F LIFE · أسامة عمران</span>
+  <nav><a href="/studio/">ستوديو الريلز للعيادات</a><a href="/sleep/">حاسبة النوم</a><a href="/ar/privacy/">الخصوصية</a><a href="/ar/terms/">الشروط</a><a href="/en/">EN</a></nav>
+</div></footer>
+
+<a class="wa" aria-label="واتساب" target="_blank" rel="noopener" href="https://wa.me/201279777609"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
 
 <script>
-(function(){
-  var root = document.getElementById('o2fV2Ar');
-  var bg = document.getElementById('o2fBg');
-  var tabs = [].slice.call(document.querySelectorAll('.tab-btn'));
-  var panels = [].slice.call(document.querySelectorAll('.tab-panel'));
-  var dockLinks = [].slice.call(document.querySelectorAll('.dock a[href^="#"]'));
-  var sections = [].slice.call(document.querySelectorAll('.section[id]'));
-
-  var rafPending = false;
-  var cachedPageH = (root ? root.offsetHeight : document.body.offsetHeight) - window.innerHeight || 1;
-  var cachedWinH = window.innerHeight;
-
-  function updateParallax() {
-    rafPending = false;
-    if (!bg) return;
-    var y = window.scrollY || 0;
-    var p = Math.max(0, Math.min(1, window.scrollY / cachedPageH));
-    bg.style.setProperty('--bg-y', (-p * 240) + 'px');
-    bg.style.setProperty('--bg-s', (1.14 + p * 0.06).toFixed(3));
-    var cur = sections[0];
-    for (var i = 0; i < sections.length; i++) {
-      var r = sections[i].getBoundingClientRect();
-      if (r.top < cachedWinH * 0.45 && r.bottom > cachedWinH * 0.2) { cur = sections[i]; break; }
-    }
-    dockLinks.forEach(function(a) {
-      a.classList.toggle('active', a.getAttribute('href') === '#' + cur.id);
-    });
-  }
-
-  window.addEventListener('scroll', function() {
-    if (!rafPending) { rafPending = true; requestAnimationFrame(updateParallax); }
-  }, { passive: true });
-
-  window.addEventListener('resize', function() {
-    cachedPageH = (root ? root.offsetHeight : document.body.offsetHeight) - window.innerHeight || 1;
-    cachedWinH = window.innerHeight;
-    updateParallax();
-  });
-
-  tabs.forEach(function(b) {
-    b.onclick = function() {
-      var id = 'tab-' + b.dataset.tab;
-      tabs.forEach(function(x) { x.classList.toggle('active', x === b); });
-      panels.forEach(function(p) { p.classList.toggle('active', p.id === id); });
-    };
-  });
-
-  dockLinks.forEach(function(a) {
-    a.onclick = function(e) {
-      var el = document.querySelector(a.getAttribute('href'));
-      if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth' }); }
-    };
-  });
-
-
-  document.querySelectorAll('.plan').forEach(function(plan) {
-    var base = Number(plan.dataset.price || 0);
-    var priceEl = plan.querySelector('.plan-price');
-    var savingEl = plan.querySelector('.saving');
-    plan.querySelectorAll('.month-picker button').forEach(function(btn) {
-      btn.onclick = function() {
-        var months = Number(btn.dataset.months || 1);
-        var discount = Number(btn.dataset.discount || 0);
-        plan.querySelectorAll('.month-picker button').forEach(function(x) { x.classList.toggle('active', x === btn); });
-        var total = Math.round(base * months * (1 - discount / 100));
-        priceEl.textContent = '$' + base;
-        savingEl.textContent = 'الإجمالي: $' + total + (discount ? ' — وفّر ' + discount + '%' : '');
-      };
-    });
-  });
-
-  var GENDER_KEY = 'o2f_gender';
-  function setGender(gender) {
-    if (gender !== 'male' && gender !== 'female') gender = 'male';
-    try { localStorage.setItem(GENDER_KEY, gender); } catch (e) {}
-    document.querySelectorAll('.gender-tab').forEach(function (b) {
-      b.classList.toggle('active', b.dataset.gender === gender);
-    });
-    document.querySelectorAll('.plan[data-gender]').forEach(function (plan) {
-      plan.classList.toggle('gender-hidden', plan.dataset.gender !== gender);
-    });
-  }
-  var savedGender = 'male';
-  try { savedGender = localStorage.getItem(GENDER_KEY) || 'male'; } catch (e) {}
-  setGender('male'); // women plans hidden — always show the single (male) list
-  document.querySelectorAll('.gender-tab').forEach(function (b) {
-    b.addEventListener('click', function () { setGender(b.dataset.gender); });
-  });
-
-  updateParallax();
-})();
+const P={eg:{m1:2400,m3:6480,m6:11520,c:'جنيه'},intl:{m1:100,m3:250,m6:450,c:'دولار'}};
+const PER={m1:'للشهر',m3:'للـ٣ شهور',m6:'للـ٦ شهور'};let r='intl',d='m3';
+function upd(){document.getElementById('amt').textContent=P[r][d].toLocaleString('en');document.getElementById('cur').textContent=P[r].c;document.getElementById('per').textContent=PER[d];}
+// السعر حسب البلد تلقائياً (نفس الموقع الحالي): مصر = جنيه، أي بلد ثاني = دولار. ما فيه اختيار يدوي.
+(function(){let c=null;try{c=localStorage.getItem('o2f_region_auto')}catch(e){}
+ if(c){r=c==='egypt'?'eg':'intl';upd();return}
+ fetch('https://ipapi.co/json/').then(x=>x.json()).then(j=>{const cc=j&&j.country_code||'';const reg=cc==='EG'?'egypt':(['SA','AE','KW','QA','BH','OM'].includes(cc)?'gulf':'international');try{localStorage.setItem('o2f_region_auto',reg)}catch(e){}r=reg==='egypt'?'eg':'intl';upd()}).catch(()=>{});})();
+document.querySelectorAll('#dur button').forEach(b=>b.onclick=()=>{d=b.dataset.d;document.querySelectorAll('#dur button').forEach(x=>x.classList.toggle('on',x===b));upd()});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
-
-    
-    
-  </main>
-
-  <footer class="o2f-site-footer border-t border-brand-line mt-20">
-  <div class="container-x py-12 grid gap-10 md:grid-cols-4 text-sm">
-    <div class="md:col-span-2">
-      <div class="flex items-center gap-2 font-display text-lg font-bold">
-        
-          <img src="/assets/images/logo.webp" alt="O2F life" class="h-9 w-auto object-contain">
-        
-      </div>
-      <p class="mt-3 text-brand-off/60 max-w-sm">
-        منصة أسامة عمران للتدريب أونلاين — لياقة، تغذية، وطب طبيعي.
-      </p>
-    </div>
-
-    <div>
-      <h4 class="text-brand-off font-semibold mb-3">روابط</h4>
-      <ul class="space-y-2 text-brand-off/60">
-        <li><a href="/ar/about/"    class="hover:text-brand-mint">عن أسامة</a></li>
-        <li><a href="/ar/services/" class="hover:text-brand-mint">الخدمات</a></li>
-        <li><a href="/ar/plans/"    class="hover:text-brand-mint">الباقات</a></li>
-        <li><a href="/ar/blog/"     class="hover:text-brand-mint">المقالات</a></li>
-        <li><a href="/ar/contact/"  class="hover:text-brand-mint">تواصل</a></li>
-      </ul>
-    </div>
-
-    <div>
-      <h4 class="text-brand-off font-semibold mb-3">تواصل</h4>
-      <ul class="space-y-2 text-brand-off/60">
-        
-        <li><a class="hover:text-brand-mint" target="_blank" rel="noopener" href="https://www.instagram.com/osama.fit/">Instagram</a></li>
-        <li><a class="hover:text-brand-mint" target="_blank" rel="noopener" href="https://www.facebook.com/O2fmax/">Facebook</a></li>
-        <li><a class="hover:text-brand-mint" target="_blank" rel="noopener" href="https://www.youtube.com/channel/UCSod-kY0CKaJmNaWcD0hVNg">YouTube</a></li>
-        <li><a class="hover:text-brand-mint" target="_blank" rel="noopener" href="https://www.tiktok.com/@osama.fit">TikTok</a></li>
-        
-      </ul>
-    </div>
-  </div>
-
-  <div class="border-t border-brand-line">
-    <div class="container-x py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-brand-off/50">
-      <span>© 2026 O2F life — جميع الحقوق محفوظة</span>
-      <span>
-        <a href="/ar/privacy/" class="hover:text-brand-mint">الخصوصية</a>
-        <span class="mx-2">·</span>
-        <a href="/ar/terms/"   class="hover:text-brand-mint">الشروط</a>
-      </span>
-    </div>
-  </div>
-</footer>
-
-  
-
-
-
-<a href="https://wa.me/201279777609?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D9%83%D8%A7%D8%A8%D8%AA%D9%86%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" target="_blank" rel="noopener" id="whatsapp-float"
-   aria-label="WhatsApp"
-   class="fixed bottom-5 ltr:right-5 rtl:left-5 z-50
-          inline-flex h-14 w-14 items-center justify-center
-          rounded-full bg-[#25D366] text-white shadow-card
-          hover:-translate-y-0.5 transition-transform">
-  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-    <path d="M20.52 3.48A11.77 11.77 0 0012.06 0C5.5 0 .17 5.34.17 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.32-1.66a11.88 11.88 0 005.74 1.47h.01c6.56 0 11.9-5.34 11.9-11.9a11.82 11.82 0 00-3.45-8.43zM12.07 21.5h-.01a9.57 9.57 0 01-4.88-1.34l-.35-.21-3.75.98 1-3.66-.23-.37a9.58 9.58 0 011.46-11.7 9.5 9.5 0 0113.43 0 9.49 9.49 0 01-6.67 16.3zm5.46-7.13c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.23-.65.08-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.8-1.68-2.1-.17-.3-.02-.47.13-.62.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.38-.02-.52-.07-.15-.67-1.62-.92-2.22-.25-.59-.5-.51-.67-.52h-.58c-.2 0-.52.07-.8.38-.27.3-1.05 1.03-1.05 2.5 0 1.48 1.08 2.9 1.23 3.1.15.2 2.12 3.23 5.13 4.53.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
-  </svg>
-</a>
-
-  <div id="o2f-chatbot" class="o2f-chatbot" data-lang="ar">
-  <button id="o2f-chat-toggle" class="o2f-chat-toggle" type="button" aria-label="O2F Assistant"><span class="o2f-chat-dot"></span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/><path d="M8 10h8M8 14h5"/></svg></button>
-  <section id="o2f-chat-panel" class="o2f-chat-panel"><header class="o2f-chat-head"><div><strong>مساعد O2F</strong><span>افهم الخدمات، طريقة العمل، المتابعة، واختار الباقة</span></div><button id="o2f-chat-close" type="button">×</button></header><div id="o2f-chat-messages" class="o2f-chat-messages"></div><div id="o2f-chat-quick" class="o2f-chat-quick"></div><form id="o2f-chat-form" class="o2f-chat-form"><input id="o2f-chat-input" type="text" autocomplete="off" placeholder="اكتب سؤالك أو هدفك..."><button type="submit">إرسال</button></form></section>
-</div>
-<style>.o2f-chatbot,.o2f-chatbot *{box-sizing:border-box}.o2f-chatbot{position:fixed;z-index:80;font-family:inherit}html[dir="ltr"] .o2f-chatbot{right:1.25rem;bottom:5.9rem}html[dir="rtl"] .o2f-chatbot{right:1.25rem;bottom:1.25rem}.o2f-chat-toggle{position:relative;width:3.6rem;height:3.6rem;border:0;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;color:#07111F;background:linear-gradient(135deg,#00D9A3,#C9A84A);box-shadow:0 20px 45px rgba(0,0,0,.35)}.o2f-chat-dot{position:absolute;top:.45rem;right:.45rem;width:.65rem;height:.65rem;border-radius:999px;background:#fff;border:2px solid #0B1220}.o2f-chat-panel{position:absolute;bottom:4.4rem;right:0;width:min(430px,calc(100vw - 2rem));height:min(720px,calc(100vh - 8rem));max-height:min(720px,calc(100vh - 8rem));overflow:hidden;display:none;flex-direction:column;color:#F7F8FA;background:rgba(11,18,32,.96);border:1px solid rgba(255,255,255,.12);border-radius:1.4rem;box-shadow:0 28px 70px rgba(0,0,0,.48);backdrop-filter:blur(18px)}.o2f-chatbot.is-open .o2f-chat-panel{display:flex}.o2f-chat-head{display:flex;justify-content:space-between;gap:1rem;padding:1rem;border-bottom:1px solid rgba(255,255,255,.1);flex:0 0 auto}.o2f-chat-head strong{display:block}.o2f-chat-head span{display:block;margin-top:.25rem;font-size:.75rem;color:rgba(247,248,250,.62)}.o2f-chat-head button{width:2rem;height:2rem;border:1px solid rgba(255,255,255,.12);border-radius:999px;color:#fff;background:rgba(255,255,255,.06);cursor:pointer}.o2f-chat-messages{padding:1rem;overflow-y:auto;display:flex;flex-direction:column;gap:.7rem;min-height:0;flex:1 1 auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}.o2f-msg{display:flex;width:100%}.o2f-msg.bot{justify-content:flex-start}.o2f-msg.user{justify-content:flex-end}.o2f-bubble{max-width:92%;padding:.78rem .9rem;border-radius:1rem;font-size:.86rem;line-height:1.7;white-space:pre-line;overflow-wrap:anywhere}.o2f-msg.bot .o2f-bubble{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.09);color:#F7F8FA}.o2f-msg.user .o2f-bubble{background:rgba(0,217,163,.16);border:1px solid rgba(0,217,163,.28);color:#F7F8FA}.o2f-typing .o2f-bubble{display:inline-flex;gap:.35rem}.o2f-typing-dot{width:.38rem;height:.38rem;border-radius:999px;background:#fff;animation:o2fDot 1s infinite}.o2f-typing-dot:nth-child(2){animation-delay:.15s}.o2f-typing-dot:nth-child(3){animation-delay:.3s}.o2f-chat-quick{padding:0 1rem .75rem;display:flex;gap:.45rem;flex-wrap:wrap;max-height:8.5rem;overflow-y:auto;flex:0 0 auto}.o2f-chip{border:1px solid rgba(0,217,163,.28);color:#00D9A3;background:rgba(0,217,163,.08);border-radius:999px;padding:.45rem .65rem;font-size:.74rem;cursor:pointer}.o2f-chip:hover{background:rgba(0,217,163,.16)}.o2f-chat-form{display:flex;gap:.5rem;padding:.85rem;border-top:1px solid rgba(255,255,255,.1);flex:0 0 auto}.o2f-chat-form input{min-width:0;flex:1;border:1px solid rgba(255,255,255,.12);border-radius:.9rem;padding:.75rem .85rem;color:#F7F8FA;background:rgba(255,255,255,.06);outline:none}.o2f-chat-form button{border:0;border-radius:.9rem;padding:.75rem .95rem;color:#07111F;background:#00D9A3;font-weight:800;cursor:pointer}@keyframes o2fDot{0%,80%,100%{opacity:.35}40%{opacity:1}}@media(max-width:640px){html[dir="ltr"] .o2f-chatbot,html[dir="rtl"] .o2f-chatbot{right:1rem;bottom:1rem}.o2f-chat-panel{position:fixed;left:.75rem;right:.75rem;bottom:5.25rem;top:auto;width:auto;height:calc(100dvh - 6.5rem);max-height:calc(100dvh - 6.5rem);border-radius:1.15rem}.o2f-chat-head{padding:.85rem}.o2f-chat-messages{padding:.85rem}.o2f-chat-quick{padding:0 .85rem .65rem;max-height:7rem}.o2f-chat-form{padding:.7rem}.o2f-chat-form input{font-size:16px}.o2f-bubble{font-size:.84rem;line-height:1.62;max-width:94%}}</style>
-<script>(function(){var root=document.getElementById('o2f-chatbot'),ar=root.getAttribute('data-lang')==='ar',wa='201279777609',msgs=document.getElementById('o2f-chat-messages'),quick=document.getElementById('o2f-chat-quick'),inp=document.getElementById('o2f-chat-input'),busy=false,lastTopic=null,S={goal:null,w:null,h:null,days:null,target:null,place:null,last:null,asked:{},notes:[],seen:{}};var L=ar?{hello:'هلا 👋 أنا مساعد O2F. أقدر أوضح لك الموقع كله بسرعة: الخدمات، طريقة العمل، المتابعة، الباقات، مكافحة الشيخوخة، الأعشاب، والميثيلين بلو.\n\nاختار موضوع من المقترحات أو اكتب هدفك مباشرة، مثل: أبغى أنزل 10 كيلو، وزني 90 وطولي 175 وأتمرن يومين.',g:'ايش هدفك الأساسي: تخسيس، زيادة عضل، أو تحسين صحة وطاقة؟',b:'أحتاج وزنك وطولك عشان يكون الترشيح أدق.',d:'كم يوم تقدر تتمرن في الأسبوع؟',wa:'مرحبا، أريد ترشيح الباقة المناسبة. بياناتي: ',q:{how:'طريقة العمل',services:'الخدمات',why:'الأهمية',rec:'رشح لي باقة',price:'الباقة والأسعار',follow:'المتابعة',nut:'التغذية',train:'التدريب',anti:'مكافحة الشيخوخة',blue:'الميثيلين بلو',herbs:'الأعشاب',wa:'واتساب',reset:'ابدأ من جديد'}}:{hello:'Hi 👋 I am the O2F assistant. I can explain the whole website: services, how it works, follow-up, plans, anti-aging, herbs, and methylene blue.\n\nChoose a suggested topic or type your goal directly, like: I want to lose 10 kg, weight 90, height 175, training 2 days.',g:'What is your main goal: fat loss, muscle gain, or better health and energy?',b:'I need weight and height to tune the recommendation.',d:'How many days per week can you train?',wa:'Hi, I want the right plan recommendation. My details: ',q:{how:'How it works',services:'Services',why:'Why it matters',rec:'Recommend a plan',price:'Plan & prices',follow:'Follow-up',nut:'Nutrition',train:'Training',anti:'Anti-aging',blue:'Methylene blue',herbs:'Herbs',wa:'WhatsApp',reset:'Start over'}};var flows={intro:['how','services','why','rec','price','anti'],how:['services','follow','why','rec','price'],services:['how','rec','price','follow','anti'],why:['how','services','follow','rec'],price:['rec','follow','services','wa'],follow:['rec','price','nut','train','wa'],nut:['train','rec','follow','price'],train:['nut','rec','follow','price'],anti:['blue','herbs','rec','follow','wa'],blue:['anti','herbs','rec','wa'],herbs:['anti','rec','follow','wa'],rec:['wa','price','follow','nut','train'],wa:['rec','price','reset']};function ordered(ids,current){var out=[],used={};(ids||flows.intro).forEach(function(id){if(id!==current&&!used[id]){out.push(id);used[id]=1}});if(!used.reset)out.push('reset');return out.slice(0,7)}function N(s){return String(s||'').toLowerCase().replace(/[أإآا]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')}function has(t,a){t=N(t);return a.some(function(x){return t.indexOf(N(x))>-1})}function numNear(text,keys,min,max){var t=N(text),m=String(text).match(/\d+(\.\d+)?/g)||[];for(var i=0;i<m.length;i++){var idx=t.indexOf(m[i]),z=t.slice(Math.max(0,idx-18),idx+22);if(keys.some(function(k){return z.indexOf(N(k))>-1})){var v=parseFloat(m[i]);if(v>=min&&v<=max)return v}}return null}function learn(text){S.notes.push(text);if(has(text,['اخس','تخسيس','دهون','كرش','lose','fat','weight']))S.goal='fat';if(has(text,['عضل','ضخامه','قوه','muscle','bulk','strength']))S.goal='muscle';if(has(text,['صحه','طاقه','health','energy','شيخوخه','anti aging']))S.goal=S.goal||'health';var w=numNear(text,['وزن','وزني','weight','kg','كيلو'],30,250);if(w)S.w=w;var h=numNear(text,['طول','طولي','height','cm'],120,230);if(h)S.h=h;var d=numNear(text,['ايام','أيام','يوم','days','day'],1,7);if(d)S.days=d;var tg=numNear(text,['اخس','انزل','lose'],4,80);if(tg)S.target=tg;if(has(text,['بيت','home']))S.place='home';if(has(text,['جيم','gym']))S.place='gym'}function bmi(){return S.w&&S.h?+(S.w/Math.pow(S.h/100,2)).toFixed(1):null}function pkey(){var b=bmi();if((S.target&&S.target>=12)||(b&&b>=30)||S.goal==='health')return'advanced';if(S.goal&&(!S.target||S.target<6)&&!S.days)return'basic';return'standard'}function pname(p){return ar?'باقة التحول الشامل':'Full Transformation Plan'}function dur(p){if(p==='advanced')return ar?'6 شهور':'6 months';if(p==='basic')return ar?'شهر كبداية أو 3 شهور لنتيجة أوضح':'1 month to start or 3 months for clearer progress';return S.target&&S.target>=8?(ar?'6 شهور أفضل':'6 months is better'):(ar?'3 شهور':'3 months')}function recommend(){var p=pkey(),b=bmi();S.last=pname(p);var r=[];if(ar){r.push('أنسب اختيار لك: '+pname(p)+'.');if(S.goal)r.push('واضح إن هدفك '+(S.goal==='fat'?'خسارة دهون':S.goal==='muscle'?'زيادة عضل':'تحسين صحة وطاقة')+'.');if(b)r.push('مؤشر جسمك التقريبي '+b+'؛ فالأفضل نمشي بخطة متدرجة.');if(S.days)r.push('بما إن المتاح '+S.days+' أيام، الخطة راح تكون مركزة ومناسبة لوقتك.');r.push('المدة المناسبة: '+dur(p)+'.');r.push('السبب: تحتاج خطة تقدر تلتزم بها، ومع متابعة تعدل عند الثبات بدل جدول ثابت.');r.push('أقدر أجهز لك رسالة واتساب بالترشيح.')}else{r.push('Best fit: '+pname(p)+'.');if(S.goal)r.push('Your goal looks like '+S.goal+'.');if(b)r.push('Estimated BMI is '+b+', so a progressive plan is better.');if(S.days)r.push('With '+S.days+' days available, the plan should be focused and realistic.');r.push('Recommended duration: '+dur(p)+'.');r.push('Reason: you need a plan you can follow, with follow-up adjustments when progress stalls.');r.push('I can prepare a WhatsApp message with this recommendation.')}return r.join('\n')}function info(id){var A={how:'طريقة العمل بسيطة: نبدأ بفهم هدفك وبياناتك، ثم نحدد الباقة المناسبة، بعدها يتم تجهيز خطة تغذية وتدريب قابلة للتطبيق، ومع المتابعة يتم تعديل الخطة حسب النتائج والطاقة والالتزام. الهدف ليس جدول وخلاص؛ الهدف نظام يمشي مع حياتك.',services:'الخدمات تشمل: خطط تغذية، تدريب منزلي أو جيم، متابعة وتحسين عادات، باقات تحول، دعم صحة وطاقة، ومحتوى تثقيفي عن مكافحة الشيخوخة. كل خدمة هدفها تحويل الكلام لخطة واضحة قابلة للتنفيذ.',why:'أهمية O2F إنك لا تأخذ خطة عامة. كل قرار ينبني على هدفك ووقتك وبياناتك. المتابعة تقلل العشوائية، وتساعدك تعرف هل تحتاج تعديل في الأكل، التدريب، النوم أو الالتزام.',price:'عندي باقة وحدة: باقة التحول الشامل. تختار شهر، أو 3 شهور (الأنسب للنتيجة)، أو 6 شهور. الأسعار تطلع لك في صفحة الباقات حسب بلدك، والاشتراك على واتساب.',follow:'المتابعة تعني مراجعة الوزن والمقاسات والطاقة والالتزام ثم تعديل الخطة. هي الفرق بين جدول ثابت ونظام فعلي يتطور معك.',nut:'التغذية حسب الهدف: تخسيس بعجز ذكي، عضل بزيادة محسوبة، وصحة بجودة أكل أفضل. الخطة لازم تناسب يومك وأكلك المفضل قدر الإمكان.',train:'التدريب حسب وقتك ومكانك. 3 أيام منظمة أفضل من خطة صعبة لا تلتزم بها. نختار مقاومة، حركة وكارديو حسب الهدف.',anti:'مكافحة الشيخوخة في O2F معناها خطة كاملة للطاقة والتعافي: نوم أفضل، عضلات أقوى، تغذية أنظف، حركة منتظمة، تقليل إجهاد، ومتابعة للتغيرات. ليست منتجًا واحدًا؛ هي نظام حياة قابل للتطبيق.',blue:'الميثيلين بلو يساعد الخلايا تنتج طاقة أفضل: تركيز أعلى وصفاء ذهن ونشاط طول اليوم، والكوتش أسامة يستخدمه بنفسه من أكثر من 5 سنين. تستلم المنتج مع طريقة الاستخدام بالتفصيل ومتابعة على الواتساب. السعر 2000 جنيه داخل مصر و50 دولار خارج مصر. تنبيه: ممنوع مع مضادات الاكتئاب ونقص إنزيم G6PD والحمل والرضاعة. للطلب اضغط واتساب.',herbs:'الأعشاب قد تكون داعمة لنمط الحياة مثل الاسترخاء، الهضم، النوم أو تقليل الإجهاد، لكنها لا تعوض التغذية والتمرين والمتابعة. الأفضل اختيارها حسب الهدف والحالة بدل استخدام عشوائي، خصوصًا مع الأدوية أو الحالات الصحية.'};var E={how:'How it works: we understand your goal and details, choose the right plan, build practical nutrition and training, then adjust through follow-up based on results, energy, and adherence. It is not just a document; it is a system built around your life.',services:'Services include nutrition plans, home or gym training, follow-up, habit improvement, transformation plans, energy and health support, and educational anti-aging content. Each service turns your goal into a clear action plan.',why:'O2F matters because you do not get a generic plan. Decisions are based on your goal, time, and data. Follow-up reduces randomness and helps identify whether food, training, sleep, or adherence needs adjustment.',price:'One plan: the Full Transformation Plan. Pick 1 month, 3 months (best for results) or 6 months. Prices for your country are on the plans page, and you sign up on WhatsApp.',follow:'Follow-up means reviewing weight, measurements, energy, and adherence, then adjusting the plan. It is the difference between a fixed document and a real evolving system.',nut:'Nutrition depends on the goal: smart deficit for fat loss, controlled surplus for muscle, better food quality for health. The plan should fit your day and food preferences as much as possible.',train:'Training depends on your time and place. 3 structured days can beat a hard plan you cannot follow. We choose resistance, movement, and cardio based on the goal.',anti:'Anti-aging at O2F means a complete energy and recovery system: better sleep, stronger muscle, cleaner nutrition, regular movement, stress control, and follow-up. It is not one product; it is a practical lifestyle system.',blue:'Methylene blue helps your cells produce energy more efficiently: sharper focus, mental clarity and steady energy. Coach Osama has used it himself for over 5 years. You get the product with a detailed usage guide and WhatsApp follow-up. Price: 2,000 EGP in Egypt, $50 outside Egypt. Important: not for use with antidepressants, G6PD deficiency, pregnancy or breastfeeding. Tap WhatsApp to order.',herbs:'Herbs can support lifestyle goals such as relaxation, digestion, sleep, or stress balance, but they do not replace nutrition, training, and follow-up. They should be chosen based on the goal and personal situation, especially with medications or health conditions.'};return(ar?A:E)[id]}function need(){if(!S.goal&&!S.asked.g){S.asked.g=1;return L.g}if((!S.w||!S.h)&&!S.asked.b){S.asked.b=1;return L.b}if(!S.days&&!S.asked.d){S.asked.d=1;return L.d}return null}function detect(text){if(has(text,['ازاي','طريقه','طريقة','خطوات','كيف','how','work','process']))return'how';if(has(text,['خدمات','خدمه','services','service']))return'services';if(has(text,['اهميه','أهمية','ليه','why','important','benefit']))return'why';if(has(text,['سعر','عرض','price','offer']))return'price';if(has(text,['متابعة','follow']))return'follow';if(has(text,['اكل','تغذيه','nutrition','food']))return'nut';if(has(text,['تمرين','training','workout']))return'train';if(has(text,['شيخوخه','مكافحة الشيخوخه','anti aging','longevity']))return'anti';if(has(text,['ميثيلين','بلو','methylene','blue']))return'blue';if(has(text,['اعشاب','أعشاب','herb','herbs']))return'herbs';if(has(text,['واتساب','whatsapp']))return'wa';if(has(text,['رشح','recommend']))return'rec';return null}function respond(text){learn(text);var id=detect(text);if(id==='wa')return openWa();if(id&&id!=='rec'){S.seen[id]=1;lastTopic=id;return bot(info(id),flows[id]||flows.intro,id)}if(S.goal||S.w||S.h||S.days||id==='rec'){var m=need();if(m&&(!S.goal||(!S.w&&!S.h&&!S.days)))return bot(m,['price','nut','train','reset'],'ask');lastTopic='rec';S.seen.rec=1;return bot(recommend(),flows.rec,'rec')}return bot(need()||L.g,flows.intro,'ask')}function add(type,text,anim,done){var row=document.createElement('div');row.className='o2f-msg '+type;var b=document.createElement('div');b.className='o2f-bubble';row.appendChild(b);msgs.appendChild(row);scroll();if(!anim){b.textContent=text;done&&done();return}var parts=String(text).split(/(\s+)/),i=0,tm=setInterval(function(){b.textContent+=parts[i]||'';i++;scroll();if(i>=parts.length){clearInterval(tm);done&&done()}},18)}function scroll(){msgs.scrollTop=msgs.scrollHeight}function typing(){var r=document.createElement('div');r.className='o2f-msg bot o2f-typing';var b=document.createElement('div');b.className='o2f-bubble';b.innerHTML='<span class="o2f-typing-dot"></span><span class="o2f-typing-dot"></span><span class="o2f-typing-dot"></span>';r.appendChild(b);msgs.appendChild(r);scroll();return r}function bot(text,ids,current){if(busy)return;busy=true;quick.innerHTML='';var t=typing();setTimeout(function(){t.remove();add('bot',text,true,function(){busy=false;chips(ordered(ids,current||lastTopic))})},900)}function user(text){add('user',text,false)}function chips(ids){quick.innerHTML='';ids.forEach(function(id){var bt=document.createElement('button');bt.type='button';bt.className='o2f-chip';bt.textContent=L.q[id]||id;bt.onclick=function(){if(busy)return;user(bt.textContent);if(id==='reset')return reset();if(id==='wa')return openWa();if(id==='rec')return respond(ar?'رشح لي':'recommend');S.seen[id]=1;lastTopic=id;return bot(info(id),flows[id]||flows.intro,id)};quick.appendChild(bt)})}function summary(){var a=[];if(S.goal)a.push('goal: '+S.goal);if(S.w)a.push('weight: '+S.w);if(S.h)a.push('height: '+S.h);if(S.days)a.push('days: '+S.days);if(S.last)a.push('recommendation: '+S.last);return a.join(' | ')}function openWa(){lastTopic='wa';window.open('https://wa.me/'+wa+'?text='+encodeURIComponent(L.wa+(summary()||S.notes.join(' | '))),'_blank','noopener');chips(ordered(flows.wa,'wa'))}function reset(){S={goal:null,w:null,h:null,days:null,target:null,place:null,last:null,asked:{},notes:[],seen:{}};lastTopic=null;msgs.innerHTML='';bot(L.hello,flows.intro,'intro')}document.getElementById('o2f-chat-toggle').onclick=function(){root.classList.toggle('is-open');if(root.classList.contains('is-open')&&!msgs.children.length)reset()};document.getElementById('o2f-chat-close').onclick=function(){root.classList.remove('is-open')};document.getElementById('o2f-chat-form').onsubmit=function(e){e.preventDefault();if(busy)return;var text=inp.value.trim();if(!text)return;user(text);inp.value='';respond(text)}})();</script>
-
-  <script src="/assets/js/main.js" defer></script>
-
-  
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      if (window.AOS) {
-        AOS.init({
-          duration: 700,
-          easing: 'ease-out-cubic',
-          once: true,
-          offset: 60,
-          disable: function () {
-            return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-          }
-        });
-      }
-    });
-  </script>
-</body>
-</html>
-<link rel="stylesheet" href="/assets/css/home-v2-hotfix.css">
-<link rel="stylesheet" href="/assets/css/home-v2-hide-whatsapp.css">
-<link rel="stylesheet" href="/assets/css/home-v2-polish.css">
-<link rel="stylesheet" href="/assets/css/home-v2-final-fixes.css">
-<link rel="stylesheet" href="/assets/css/home-v2-nav-restore.css">
-<link rel="stylesheet" href="/assets/css/home-v2-stability.css">
-<link rel="stylesheet" href="/assets/css/home-v2-ar-match.css">
-<script src="/assets/js/home-v2-hotfix.js" defer></script>
-<script src="/assets/js/home-v2-final-fixes.js" defer></script>
+</body></html>
