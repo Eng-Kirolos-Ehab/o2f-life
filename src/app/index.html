@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#070908">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="O2F LIFE">
+<title>O2F LIFE</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&family=Cormorant+Garamond:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070908;--card:#131411;--line:#2a2618;--tx:#f3efe4;--mut:#a59f8c;--gold:#e9b949;--gold2:#fbe58a;--ok:#3dbe7a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:Alexandria,system-ui,sans-serif}
+body{padding:env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 90px);min-height:100vh;
+ background:radial-gradient(120% 60% at 50% -10%,#2a2210 0%,#070908 60%)}
+.wrap{max-width:520px;margin:0 auto;padding:18px 16px}
+.top{display:flex;align-items:center;gap:12px;margin:8px 0 18px}
+.top img{width:46px;height:46px;border-radius:12px}
+.top h1{font-size:19px;margin:0;font-weight:800}
+.top p{margin:2px 0 0;color:var(--mut);font-size:13px}
+.tag{font:italic 600 17px 'Cormorant Garamond',serif;color:var(--gold);direction:ltr}
+.ring{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px}
+.ring svg{width:84px;height:84px;flex:none}
+.ring b{font-size:30px}
+.ring small{display:block;color:var(--mut);font-size:13px;margin-top:4px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:14px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 0;text-align:center;font-size:11px;color:var(--mut);cursor:pointer;position:relative}
+.day b{display:block;font-size:16px;color:var(--tx);margin-top:2px}
+.day.on{border-color:var(--gold);background:#231d0d}
+.day.fut{opacity:.35;pointer-events:none}
+.day i{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:var(--ok);display:none}
+.day.full i{display:block}
+.it{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:10px}
+.it .ic{font-size:26px;width:40px;text-align:center}
+.it .nm{flex:1;font-weight:600;font-size:15px}
+.it .nm small{display:block;color:var(--mut);font-weight:400;font-size:12px;margin-top:3px}
+.tg{width:58px;height:34px;border-radius:20px;background:#2b2a25;border:none;position:relative;cursor:pointer;flex:none}
+.tg::after{content:'';position:absolute;top:4px;right:4px;width:26px;height:26px;border-radius:50%;background:#77736a;transition:.2s}
+.tg.on{background:var(--ok)}.tg.on::after{right:28px;background:#fff}
+.ct{display:flex;align-items:center;gap:8px;flex:none}
+.ct button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#1d1c17;color:var(--tx);font-size:20px;cursor:pointer}
+.ct span{min-width:44px;text-align:center;font-weight:800}
+.cups{display:flex;gap:3px;margin-top:6px}.cups i{width:9px;height:12px;border-radius:2px;background:#2b2a25}.cups i.f{background:#4aa8ff}
+.btn{display:block;width:100%;border:none;border-radius:18px;padding:16px;font:800 16px Alexandria;cursor:pointer}
+.gold{background:linear-gradient(135deg,#cc8a17,#fbe58a 50%,#c98716);color:#1a1405}
+.ghost{background:transparent;border:1px solid var(--line);color:var(--tx);margin-top:10px}
+.rep-cta{margin-top:16px}
+.done-box{background:#10251a;border:1px solid #1f6b43;color:#bff0d3;border-radius:18px;padding:14px;text-align:center;margin-top:16px}
+.sheet{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:20;display:none}
+.sheet.show{display:block}
+.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:10px}
+.q.miss{border-color:#c0392b}
+.q h3{font-size:15px;margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:#1d1c17;color:var(--tx);border-radius:20px;padding:8px 14px;font:600 14px Alexandria;cursor:pointer}
+.chip.on{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+input,textarea{width:100%;background:#1d1c17;border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:12px;font:16px Alexandria;margin-top:8px}
+textarea{min-height:48px}
+.two{display:flex;gap:8px}
+.toast{position:fixed;bottom:calc(env(safe-area-inset-bottom) + 20px);left:50%;transform:translateX(-50%);background:#1d1c17;border:1px solid var(--gold);padding:10px 18px;border-radius:30px;font-size:14px;display:none;z-index:40}
+.install{background:#1b170b;border:1px dashed var(--gold);border-radius:18px;padding:14px;margin-bottom:14px;font-size:14px;line-height:1.7;display:none}
+.install b{color:var(--gold)}
+.sync{font-size:11px;color:var(--mut);text-align:center;margin-top:12px}
+.err{text-align:center;padding:60px 20px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><div class="err">جاري التحميل…</div></div>
+
+<div class="sheet" id="sheet"><div class="wrap">
+  <div class="top"><img src="icon-192.png" alt=""><div><h1>تقرير الأسبوع</h1><p id="rp-sub"></p></div></div>
+  <div id="rp-body"></div>
+  <button class="btn gold" id="rp-send">📤 إرسال التقرير</button>
+  <button class="btn ghost" id="rp-close">رجوع</button>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const SB='https://qalzanmeusuqssrgxumg.supabase.co', KEY='sb_publishable_9VVNo9eKlSTyVaE1a2GICA_xGESK9TC';
+const qs=new URLSearchParams(location.search);
+let T=qs.get('t')||localStorage.getItem('o2f_t')||'';
+if(qs.get('t'))localStorage.setItem('o2f_t',T);
+let D=null, sel=null, ticks={}, Q=JSON.parse(localStorage.getItem('o2f_q')||'[]');
+const $=s=>document.querySelector(s);
+const DN=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const toast=t=>{const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2200)};
+const g=(m,f)=>D&&D.gender==='f'?f:m;
+const iso=d=>d.toISOString().slice(0,10);
+const addDays=(s,n)=>{const d=new Date(s+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return iso(d)};
+
+async function rpc(fn,body){
+  const r=await fetch(SB+'/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify(body)});
+  if(!r.ok)throw new Error(r.status);return r.json();
+}
+function saveQ(){localStorage.setItem('o2f_q',JSON.stringify(Q));const s=$('#sync');if(s)s.textContent=Q.length?'⏳ '+Q.length+' تأشيرة تنتظر النت وتنرسل لحالها':'✓ كل شيء محفوظ عندنا';}
+async function flush(){
+  while(Q.length){const x=Q[0];try{await rpc('app_tick',x);Q.shift();saveQ();}catch(e){break;}}
+}
+function setTick(item,val){
+  ticks[sel+'|'+item]=val;
+  Q=Q.filter(x=>!(x.p_day===sel&&x.p_item===item));Q.push({p_token:T,p_day:sel,p_item:item,p_val:val});saveQ();
+  localStorage.setItem('o2f_ticks',JSON.stringify(ticks));
+  render();flush();
+}
+function weekDays(){return [...Array(7)].map((_,i)=>addDays(D.week_start,i));}
+function dayScore(day){let d=0,t=0;D.items.forEach(it=>{const m=it.max||1;t+=m;d+=Math.min(ticks[day+'|'+it.id]||0,m)});return t?d/t:0}
+function render(){
+  const wd=weekDays(), today=D.today;
+  const past=wd.filter(d=>d<=today);
+  const pct=Math.round(past.reduce((a,d)=>a+dayScore(d),0)/Math.max(past.length,1)*100);
+  const C=2*Math.PI*36;
+  const dow=new Date(today+'T12:00:00Z').getUTCDay();
+  const repDay=(dow===5||dow===6);
+  let h=`<div class="top"><img src="icon-192.png" alt=""><div><h1>هلا ${D.name} 👋</h1><div class="tag">creating your lifestyle</div></div></div>
+  <div class="install" id="inst"></div>
+  <div class="ring"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="36" fill="none" stroke="#2b2a25" stroke-width="8"/>
+   <circle cx="42" cy="42" r="36" fill="none" stroke="url(#gg)" stroke-width="8" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-pct/100)}" transform="rotate(-90 42 42)"/>
+   <defs><linearGradient id="gg"><stop offset="0" stop-color="#cc8a17"/><stop offset=".5" stop-color="#fbe58a"/><stop offset="1" stop-color="#c98716"/></linearGradient></defs></svg>
+   <div><b>${pct}٪</b><small>التزامك هالأسبوع (من السبت)</small></div></div>
+  <div class="days">${wd.map(d=>{const n=new Date(d+'T12:00:00Z');return `<div class="day ${d===sel?'on':''} ${d>today?'fut':''} ${dayScore(d)>=1?'full':''}" data-d="${d}">${DN[n.getUTCDay()].replace('ال','')}<b>${n.getUTCDate()}</b><i></i></div>`}).join('')}</div>`;
+  D.items.forEach(it=>{
+    const v=ticks[sel+'|'+it.id]||0, m=it.max||1;
+    if(m===1) h+=`<div class="it"><div class="ic">${it.ic}</div><div class="nm">${it.t}</div><button class="tg ${v?'on':''}" data-i="${it.id}" aria-label="${it.t}"></button></div>`;
+    else h+=`<div class="it"><div class="ic">${it.ic}</div><div class="nm">${it.t}<small>${v} من ${m} ${it.unit||''}</small><div class="cups">${[...Array(m)].map((_,k)=>`<i class="${k<v?'f':''}"></i>`).join('')}</div></div>
+      <div class="ct"><button data-m="${it.id}">−</button><span>${v}</span><button data-p="${it.id}">+</button></div></div>`;
+  });
+  if(D.report_sent) h+=`<div class="done-box">✅ وصلني تقريرك لهالأسبوع، أقرأه بنفسي وأرد ${g('عليك','عليكِ')} 🤍</div>`;
+  else h+=`<div class="rep-cta"><button class="btn gold" id="rep">📋 تقرير الأسبوع${repDay?' (اليوم موعده)':''}</button></div>`;
+  if(D.plan_url) h+=`<a class="btn ghost" style="text-align:center;text-decoration:none" href="${D.plan_url}">📖 برنامجي</a>`;
+  h+=`<div class="sync" id="sync"></div>`;
+  $('#app').innerHTML=h;saveQ();installHint();
+  document.querySelectorAll('.day').forEach(e=>e.onclick=()=>{sel=e.dataset.d;render()});
+  document.querySelectorAll('.tg').forEach(e=>e.onclick=()=>setTick(e.dataset.i,(ticks[sel+'|'+e.dataset.i]||0)?0:1));
+  document.querySelectorAll('[data-p]').forEach(e=>e.onclick=()=>{const it=D.items.find(x=>x.id===e.dataset.p);setTick(it.id,Math.min((ticks[sel+'|'+it.id]||0)+1,it.max))});
+  document.querySelectorAll('[data-m]').forEach(e=>e.onclick=()=>setTick(e.dataset.m,Math.max((ticks[sel+'|'+e.dataset.m]||0)-1,0)));
+  const r=$('#rep');if(r)r.onclick=openReport;
+}
+/* ---------- install hint ---------- */
+let bip=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();bip=e;installHint()});
+function installHint(){
+  const el=$('#inst');if(!el)return;
+  if(matchMedia('(display-mode: standalone)').matches||navigator.standalone){el.style.display='none';return}
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  if(bip){el.innerHTML=`<b>ثبّت O2F على شاشتك</b> عشان تفتحه بضغطة وحدة.<br><button class="btn gold" style="margin-top:10px" id="instb">➕ إضافة للشاشة الرئيسية</button>`;el.style.display='block';$('#instb').onclick=async()=>{bip.prompt();await bip.userChoice;bip=null;el.style.display='none'};}
+  else if(ios){el.innerHTML=`<b>ثبّت O2F على شاشتك:</b><br>١. اضغط زر المشاركة <span style="font-size:18px">⬆️</span> تحت في سفاري<br>٢. اختار «إضافة إلى الشاشة الرئيسية»<br>٣. اضغط «إضافة» ✅`;el.style.display='block';}
+}
+/* ---------- weekly report ---------- */
+const QS=[
+{t:"حالة النوم خلال الأسبوع",o:["عميق","متقطع","مضطرب"],bad:["متقطع","مضطرب"]},
+{t:"الالتزام بالتمرين",o:["مكتمل","متقطع"],bad:["متقطع"]},
+{t:"الالتزام بالتغذية",o:["مكتملة","غير مكتملة"],bad:["غير مكتملة"]},
+{t:"الالتزام بالخطوات",o:["مكتملة","غير مكتملة"],bad:["غير مكتملة"]},
+{t:"الالتزام بالكارديو",o:["مكتمل","غير مكتمل"],bad:["غير مكتمل"]},
+{t:"الالتزام بشرب الماء",o:["مكتمل","غير مكتمل"],bad:["غير مكتمل"]},
+{t:"تمارين التنفس",o:["مكتملة","غير مكتملة"],bad:["غير مكتملة"]},
+{t:"تمارين Mobility",o:["مكتملة","غير مكتملة"],bad:["غير مكتملة"]},
+{t:"الضغط أو التوتر",o:["شديد","متوسط","منخفض"],bad:["شديد"]},
+{t:"آلام العضلات",o:["شديد","متوسط","منخفض"],bad:["شديد"]},
+{t:"الهضم",o:["جيد","متوسط","سيء"],bad:["سيء"]},
+{t:"الشهية",o:["مرتفعة","متوسطة","منخفضة"],bad:[]}];
+const ans={};
+function openReport(){
+  $('#rp-sub').textContent='الأسبوع من '+D.report_week;
+  let h=`<div class="q" data-k="w"><h3>⚖️ الوزن والخصر (الصبح على الريق)</h3><div class="two"><input id="rw" type="number" inputmode="decimal" step="0.1" placeholder="الوزن كجم"><input id="rws" type="number" inputmode="decimal" step="0.5" placeholder="الخصر سم (اختياري)"></div></div>`;
+  QS.forEach((q,i)=>h+=`<div class="q" data-k="${i}"><h3>${i+2}. ${q.t}</h3><div class="chips">${q.o.map(o=>`<button class="chip" data-q="${i}">${o}</button>`).join('')}</div><textarea data-n="${i}" placeholder="ملاحظة (اختياري)"></textarea></div>`);
+  h+=`<div class="q"><h3>📝 أي شيء ${g('تحب تقوله','تحبين تقولينه')} لي هالأسبوع؟</h3><textarea id="rnote" placeholder="${g('اكتب','اكتبي')} هنا… (اختياري)"></textarea></div>`;
+  $('#rp-body').innerHTML=h;
+  document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{const i=c.dataset.q;ans[i]=c.textContent;c.parentNode.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));const q=QS[i];const ta=c.closest('.q').querySelector('textarea');ta.placeholder=q.bad.includes(ans[i])?g('اكتب','اكتبي')+' السبب باختصار (مطلوب)':'ملاحظة (اختياري)';c.closest('.q').classList.remove('miss')});
+  $('#sheet').classList.add('show');scrollTo(0,0);
+}
+$('#rp-close').onclick=()=>$('#sheet').classList.remove('show');
+$('#rp-send').onclick=async()=>{
+  const w=$('#rw').value, miss=[];
+  if(!w){miss.push('w');document.querySelector('.q[data-k="w"]').classList.add('miss')}
+  const out={weight:w,waist:$('#rws').value,answers:[],flags:[],note:$('#rnote').value.trim()};
+  QS.forEach((q,i)=>{const a=ans[i]||'',n=document.querySelector(`[data-n="${i}"]`).value.trim();
+    if(!a||(q.bad.includes(a)&&!n)){miss.push(i);document.querySelector(`.q[data-k="${i}"]`).classList.add('miss')}
+    out.answers.push({q:q.t,a,n});if(q.bad.includes(a))out.flags.push(q.t+': '+a+(n?' — '+n:''));});
+  if(miss.length){toast('كمّل الأسئلة المعلّمة بالأحمر 🙏');document.querySelector('.q.miss').scrollIntoView({behavior:'smooth',block:'center'});return}
+  const b=$('#rp-send');b.disabled=true;b.textContent='جاري الإرسال…';
+  try{
+    const id=await rpc('app_report',{p_token:T,p_data:out});
+    if(!id)throw new Error('x');
+    fetch(SB+'/functions/v1/app-notify',{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({id,token:T})}).catch(()=>{});
+    localStorage.removeItem('o2f_draft');D.report_sent=true;$('#sheet').classList.remove('show');render();toast('✅ وصل تقريرك');
+  }catch(e){
+    localStorage.setItem('o2f_draft',JSON.stringify(out));
+    b.disabled=false;b.textContent='📤 إرسال التقرير';
+    toast('النت ضعيف، حفظت تقريرك وجرّب مرة ثانية');
+  }
+};
+/* ---------- boot ---------- */
+async function boot(){
+  if(!T){$('#app').innerHTML='<div class="err">افتح اللينك اللي أرسلته لك على واتساب 🤍</div>';return}
+  ticks=JSON.parse(localStorage.getItem('o2f_ticks')||'{}');
+  try{
+    await flush();
+    D=await rpc('app_get',{p_token:T});
+    if(!D){$('#app').innerHTML='<div class="err">اللينك هذا ما يشتغل. كلّمني على واتساب 🤍</div>';return}
+    localStorage.setItem('o2f_d',JSON.stringify(D));
+    D.ticks.forEach(x=>ticks[x.day+'|'+x.item]=x.val);
+    Q.forEach(x=>ticks[x.p_day+'|'+x.p_item]=x.p_val);
+  }catch(e){D=JSON.parse(localStorage.getItem('o2f_d')||'null');if(!D){$('#app').innerHTML='<div class="err">ما في نت. افتحه مرة ثانية لما يرجع النت.</div>';return}}
+  sel=sel||D.today;render();
+}
+addEventListener('online',flush);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+boot();
+</script>
+</body>
+</html>
