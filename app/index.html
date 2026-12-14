@@ -10,7 +10,10 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="O2F LIFE">
 <title>O2F LIFE</title>
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="manifest" href="manifest.webmanifest" id="mf">
+<script>/* iPhone: the home-screen app has its own storage, so it must start from the full link with the client's code.
+   Without the manifest, Safari saves the current address (with ?t=) as the icon's start page. */
+if(/iphone|ipad|ipod/i.test(navigator.userAgent)){document.getElementById('mf').remove();}</script>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&family=Cormorant+Garamond:ital,wght@1,600&display=swap" rel="stylesheet">
@@ -198,7 +201,8 @@ $('#rp-send').onclick=async()=>{
 };
 /* ---------- boot ---------- */
 async function boot(){
-  if(!T){$('#app').innerHTML='<div class="err">افتح اللينك اللي أرسلته لك على واتساب 🤍</div>';return}
+  if(!T){$('#app').innerHTML='<div class="err">الصق هنا اللينك اللي أرسلته لك على واتساب 🤍<input id="tin" placeholder="o2-f.com/app/?t=..." style="direction:ltr"><button class="btn gold" id="tok" style="margin-top:10px">دخول</button></div>';
+  $('#tok').onclick=()=>{const v=$('#tin').value.trim();const m=v.match(/[a-f0-9]{24}/i);if(m){T=m[0];localStorage.setItem('o2f_t',T);boot();}else toast('اللينك مو صحيح');};return}
   ticks=JSON.parse(localStorage.getItem('o2f_ticks')||'{}');
   try{
     await flush();
