@@ -170,10 +170,10 @@ description: "باقة التحول الشامل مع الكوتش أسامة ع
 
 <script>
 (function () {
-  const REGION_KEY = 'o2f_region_auto';
+  const REGION_KEY = 'o2f_region_v2';
   const DEFAULT_REGION = 'international';
   const regionPrefix = { egypt: 'egypt', gulf: 'gulf', international: 'intl' };
-  const gulfCountries = ['SA', 'AE', 'KW', 'QA', 'BH', 'OM'];
+  const gulfCountries = ['SA']; // Dec 18 2026: only Saudi Arabia pays in SAR; other Gulf = USD
   const REFERRAL_DISC = {
     egypt:         { amount: '{{ referral.discount.egypt.amount if referral else "500" }}',  currency: '{{ referral.discount.egypt.currency if referral else "EGP" }}' },
     gulf:          { amount: '{{ referral.discount.gulf.amount if referral else "10" }}',   currency: '{{ referral.discount.gulf.currency if referral else "USD" }}' },

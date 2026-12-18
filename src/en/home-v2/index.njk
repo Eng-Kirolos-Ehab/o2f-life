@@ -325,16 +325,17 @@ p,li,span{color:var(--muted);line-height:1.72}
                     data-fixed-currency="{{ plan.fixed_currency }}"
                     data-eg-m1="{{ plan.eg_m1 }}" data-eg-m3="{{ plan.eg_m3 }}" data-eg-m6="{{ plan.eg_m6 }}"
                     data-gulf-m1="{{ plan.gulf_m1 }}" data-gulf-m3="{{ plan.gulf_m3 }}" data-gulf-m6="{{ plan.gulf_m6 }}"
-                    data-int-m1="{{ plan.intl_m1 }}" data-int-m3="{{ plan.intl_m3 }}" data-int-m6="{{ plan.intl_m6 }}">
+                    data-int-m1="{{ plan.intl_m1 }}" data-int-m3="{{ plan.intl_m3 }}" data-int-m6="{{ plan.intl_m6 }}"
+                    data-sa-m1="{{ plan.sa_m1 }}" data-sa-m3="{{ plan.sa_m3 }}" data-sa-m6="{{ plan.sa_m6 }}">
             <span class="kicker">{{ plan.kicker }}</span>
             <h3>{{ plan.name }}</h3>
             <div class="price"><span class="plan-price">${{ plan.price }}</span> <small class="plan-currency">/ month</small></div>
             <div class="month-picker">
               <button type="button" data-months="1">1M</button>
-              <button type="button" class="active" data-months="3">3M</button>
-              <button type="button" data-months="6">6M</button>
+              <button type="button" data-months="3">3M</button>
+              <button type="button" class="active" data-months="6">6M ★</button>
             </div>
-            <span class="saving">Total: ${{ plan.intl_m3 }}</span>
+            <span class="saving">Total: ${{ plan.intl_m6 }}</span>
             <p>{{ plan.blurb }}</p>
             <ul class="features">
               {% for feat in plan.features %}
@@ -342,7 +343,7 @@ p,li,span{color:var(--muted);line-height:1.72}
               {% endfor %}
             </ul>
             <a class="btn primary plan-wa" target="_blank" rel="noopener" data-plan-name="{{ plan.name }}"
-               href="https://wa.me/{{ site.social.whatsapp | replace('+', '') }}?text={{ ('Hi Coach Osama, I would like to subscribe to the ' + plan.name + ' (3 months)') | urlencode }}">Subscribe on WhatsApp</a>
+               href="https://wa.me/{{ site.social.whatsapp | replace('+', '') }}?text={{ ('Hi Coach Osama, I would like to subscribe to the ' + plan.name + ' (6 months)') | urlencode }}">Subscribe on WhatsApp</a>
             {% if plan.note %}<p class="plan-note">{{ plan.note }}</p>{% endif %}
           </article>
           {% endif %}{% endfor %}

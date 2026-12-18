@@ -8,74 +8,74 @@
     "pricing": {
       "egypt": {
         "m1": {
-          "amount": "2,400",
+          "amount": "2,690",
           "currency": "EGP",
           "label": "per month",
           "label_ar": "شهريًا"
         },
         "m3": {
-          "amount": "2,160",
+          "amount": "2,330",
           "currency": "EGP",
           "label": "/mo · 3-month plan",
           "label_ar": "شهريًا · باقة 3 شهور",
-          "total": "6,480",
-          "save": "10%"
+          "total": "6,990",
+          "save": "13%"
         },
         "m6": {
-          "amount": "1,920",
+          "amount": "1,915",
           "currency": "EGP",
           "label": "/mo · 6-month plan",
           "label_ar": "شهريًا · باقة 6 شهور",
-          "total": "11,520",
-          "save": "20%"
+          "total": "11,490",
+          "save": "29%"
         }
       },
       "gulf": {
         "m1": {
-          "amount": "100",
-          "currency": "USD",
+          "amount": "449",
+          "currency": "SAR",
           "label": "per month",
           "label_ar": "شهريًا"
         },
         "m3": {
-          "amount": "83",
-          "currency": "USD",
+          "amount": "373",
+          "currency": "SAR",
           "label": "/mo · 3-month plan",
           "label_ar": "شهريًا · باقة 3 شهور",
-          "total": "250",
+          "total": "1,119",
           "save": "17%"
         },
         "m6": {
-          "amount": "75",
-          "currency": "USD",
+          "amount": "280",
+          "currency": "SAR",
           "label": "/mo · 6-month plan",
           "label_ar": "شهريًا · باقة 6 شهور",
-          "total": "450",
-          "save": "25%"
+          "total": "1,679",
+          "save": "38%"
         }
       },
       "international": {
         "m1": {
-          "amount": "100",
+          "amount": "119",
           "currency": "USD",
           "label": "per month",
           "label_ar": "شهريًا"
         },
         "m3": {
-          "amount": "83",
+          "amount": "100",
           "currency": "USD",
           "label": "/mo · 3-month plan",
           "label_ar": "شهريًا · باقة 3 شهور",
-          "total": "250",
-          "save": "17%"
+          "total": "299",
+          "save": "16%"
         },
         "m6": {
           "amount": "75",
           "currency": "USD",
           "label": "/mo · 6-month plan",
           "label_ar": "شهريًا · باقة 6 شهور",
-          "total": "450",
-          "save": "25%"
+          "total": "449",
+          "save": "37%"
         }
       }
     },
@@ -119,74 +119,74 @@
     "pricing": {
       "egypt": {
         "m1": {
-          "amount": "2,400",
+          "amount": "2,690",
           "currency": "EGP",
           "label": "per month",
           "label_ar": "شهريًا"
         },
         "m3": {
-          "amount": "2,160",
+          "amount": "2,330",
           "currency": "EGP",
           "label": "/mo · 3-month plan",
           "label_ar": "شهريًا · باقة 3 شهور",
-          "total": "6,480",
-          "save": "10%"
+          "total": "6,990",
+          "save": "13%"
         },
         "m6": {
-          "amount": "1,920",
+          "amount": "1,915",
           "currency": "EGP",
           "label": "/mo · 6-month plan",
           "label_ar": "شهريًا · باقة 6 شهور",
-          "total": "11,520",
-          "save": "20%"
+          "total": "11,490",
+          "save": "29%"
         }
       },
       "gulf": {
         "m1": {
-          "amount": "600",
+          "amount": "449",
           "currency": "SAR",
           "label": "per month",
           "label_ar": "شهريًا"
         },
         "m3": {
-          "amount": "510",
+          "amount": "373",
           "currency": "SAR",
           "label": "/mo · 3-month plan",
           "label_ar": "شهريًا · باقة 3 شهور",
-          "total": "1,530",
-          "save": "15%"
+          "total": "1,119",
+          "save": "17%"
         },
         "m6": {
-          "amount": "450",
+          "amount": "280",
           "currency": "SAR",
           "label": "/mo · 6-month plan",
           "label_ar": "شهريًا · باقة 6 شهور",
-          "total": "2,700",
-          "save": "25%"
+          "total": "1,679",
+          "save": "38%"
         }
       },
       "international": {
         "m1": {
-          "amount": "160",
+          "amount": "119",
           "currency": "USD",
           "label": "per month",
           "label_ar": "شهريًا"
         },
         "m3": {
-          "amount": "136",
+          "amount": "100",
           "currency": "USD",
           "label": "/mo · 3-month plan",
           "label_ar": "شهريًا · باقة 3 شهور",
-          "total": "408",
-          "save": "15%"
+          "total": "299",
+          "save": "16%"
         },
         "m6": {
-          "amount": "120",
+          "amount": "75",
           "currency": "USD",
           "label": "/mo · 6-month plan",
           "label_ar": "شهريًا · باقة 6 شهور",
-          "total": "720",
-          "save": "25%"
+          "total": "449",
+          "save": "37%"
         }
       }
     },

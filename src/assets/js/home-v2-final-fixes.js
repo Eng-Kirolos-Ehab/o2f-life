@@ -78,14 +78,14 @@
     var cards=[].slice.call(document.querySelectorAll('#plans .plan'));
     var currency='USD',region='int';
 
-    // Egypt pays in EGP; every other country (Gulf included) sees USD.
+    // Dec 18 2026 (Osama): Egypt = EGP, Saudi Arabia = SAR, every other country = USD.
     function regionFromCountry(c){
-      return String(c||'').toUpperCase()==='EG'?'eg':'int';
+      c=String(c||'').toUpperCase();return c==='EG'?'eg':(c==='SA'?'sa':'int');
     }
     function setRegion(r){
-      region=r==='eg'?'eg':'int';
-      currency=region==='eg'?'EGP':'USD';
-      document.querySelectorAll('.geo-text').forEach(function(el){el.textContent=region==='eg'?el.dataset.eg:el.dataset.int});
+      region=(r==='eg'||r==='sa')?r:'int';
+      currency=region==='eg'?'EGP':(region==='sa'?'SAR':'USD');
+      document.querySelectorAll('.geo-text').forEach(function(el){el.textContent=region==='eg'?el.dataset.eg:(region==='sa'&&el.dataset.sa?el.dataset.sa:el.dataset.int)});
       cards.forEach(function(plan){updatePlan(plan,plan.querySelector('.month-picker button.active')||plan.querySelector('.month-picker button'))});
     }
     function updatePlan(plan,btn){
@@ -105,7 +105,7 @@
       var m1=Number(plan.dataset[region+'M1']||plan.dataset.intM1||0);
       var pct=m1&&months!=='1'?Math.round((1-raw/(m1*Number(months)))*100):0;
       var sv=pct>0?((' — ')+(isAr2?'وفّر ':'save ')+pct+'%'):'';
-      var best=months==='3'?(isAr2?' · الأنسب للنتيجة ★':' · Best for results ★'):'';
+      var best=months==='6'?(isAr2?' · الأوفر وأفضل نتيجة ★':' · Best value & results ★'):'';
       if(saving)saving.textContent=(isAr2?'الإجمالي: ':'Total: ')+raw.toLocaleString('en-US')+' '+cardCurrency+sv+best;
       var wa=plan.querySelector('.plan-wa');
       if(wa){
