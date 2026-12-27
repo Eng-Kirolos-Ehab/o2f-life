@@ -177,15 +177,15 @@ else if(h.indexOf('/start/')===0||h.indexOf('/start/')>-1&&h.indexOf('o2-f.com')
                     ring-2 ring-brand-mint/60"
              data-aos="fade-up" data-aos-delay="100"
              data-gender="male"
-             data-egypt-m1-amount="2,400"   data-egypt-m1-currency="EGP"   data-egypt-m1-label="per month"
-             data-egypt-m3-amount="2,160"   data-egypt-m3-currency="EGP"   data-egypt-m3-label="/mo · 3-month plan"   data-egypt-m3-save="10%"   data-egypt-m3-total="6,480"
-             data-egypt-m6-amount="1,920"   data-egypt-m6-currency="EGP"   data-egypt-m6-label="/mo · 6-month plan"   data-egypt-m6-save="20%"   data-egypt-m6-total="11,520"
-             data-gulf-m1-amount="100"     data-gulf-m1-currency="USD"     data-gulf-m1-label="per month"
-             data-gulf-m3-amount="83"     data-gulf-m3-currency="USD"     data-gulf-m3-label="/mo · 3-month plan"     data-gulf-m3-save="17%"     data-gulf-m3-total="250"
-             data-gulf-m6-amount="75"     data-gulf-m6-currency="USD"     data-gulf-m6-label="/mo · 6-month plan"     data-gulf-m6-save="25%"     data-gulf-m6-total="450"
-             data-intl-m1-amount="100" data-intl-m1-currency="USD" data-intl-m1-label="per month"
-             data-intl-m3-amount="83" data-intl-m3-currency="USD" data-intl-m3-label="/mo · 3-month plan" data-intl-m3-save="17%" data-intl-m3-total="250"
-             data-intl-m6-amount="75" data-intl-m6-currency="USD" data-intl-m6-label="/mo · 6-month plan" data-intl-m6-save="25%" data-intl-m6-total="450">
+             data-egypt-m1-amount="2,690"   data-egypt-m1-currency="EGP"   data-egypt-m1-label="per month"
+             data-egypt-m3-amount="2,330"   data-egypt-m3-currency="EGP"   data-egypt-m3-label="/mo · 3-month plan"   data-egypt-m3-save="13%"   data-egypt-m3-total="6,990"
+             data-egypt-m6-amount="1,915"   data-egypt-m6-currency="EGP"   data-egypt-m6-label="/mo · 6-month plan"   data-egypt-m6-save="29%"   data-egypt-m6-total="11,490"
+             data-gulf-m1-amount="449"     data-gulf-m1-currency="SAR"     data-gulf-m1-label="per month"
+             data-gulf-m3-amount="373"     data-gulf-m3-currency="SAR"     data-gulf-m3-label="/mo · 3-month plan"     data-gulf-m3-save="17%"     data-gulf-m3-total="1,119"
+             data-gulf-m6-amount="280"     data-gulf-m6-currency="SAR"     data-gulf-m6-label="/mo · 6-month plan"     data-gulf-m6-save="38%"     data-gulf-m6-total="1,679"
+             data-intl-m1-amount="119" data-intl-m1-currency="USD" data-intl-m1-label="per month"
+             data-intl-m3-amount="100" data-intl-m3-currency="USD" data-intl-m3-label="/mo · 3-month plan" data-intl-m3-save="16%" data-intl-m3-total="299"
+             data-intl-m6-amount="75" data-intl-m6-currency="USD" data-intl-m6-label="/mo · 6-month plan" data-intl-m6-save="37%" data-intl-m6-total="449">
 
           <div class="flex flex-wrap gap-2 mb-3 min-h-[1.75rem]">
             <span class="chip bg-brand-mint text-brand-ink border-brand-mint text-xs font-bold">★ Best for results: 3 months</span>
@@ -208,7 +208,7 @@ else if(h.indexOf('/start/')===0||h.indexOf('/start/')>-1&&h.indexOf('o2-f.com')
 
           <div class="mb-1">
             <div class="flex items-baseline gap-2 flex-wrap">
-              <span class="text-4xl font-bold text-brand-mint price-amount">100</span>
+              <span class="text-4xl font-bold text-brand-mint price-amount">119</span>
               <span class="text-brand-off/70 text-sm price-currency">USD</span>
             </div>
             <div class="text-brand-off/50 text-xs price-label mt-0.5">per month</div>
@@ -272,10 +272,10 @@ else if(h.indexOf('/start/')===0||h.indexOf('/start/')>-1&&h.indexOf('o2-f.com')
 
 <script>
 (function () {
-  const REGION_KEY = 'o2f_region_auto';
+  const REGION_KEY = 'o2f_region_v2';
   const DEFAULT_REGION = 'international';
   const regionPrefix = { egypt: 'egypt', gulf: 'gulf', international: 'intl' };
-  const gulfCountries = ['SA', 'AE', 'KW', 'QA', 'BH', 'OM'];
+  const gulfCountries = ['SA']; // Dec 18 2026: only Saudi Arabia pays in SAR; other Gulf = USD
   const REFERRAL_DISC = {
     egypt:         { amount: '500',  currency: 'EGP' },
     gulf:          { amount: '10',   currency: 'USD' },
