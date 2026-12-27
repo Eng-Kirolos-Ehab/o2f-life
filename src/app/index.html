@@ -148,9 +148,11 @@ async function rpc(fn,body){
 function saveQ(){localStorage.setItem('o2f_q',JSON.stringify(Q));const s=$('#sync');if(s)s.textContent=Q.length?'⏳ '+Q.length+' تنتظر النت وتنرسل لحالها':'✓ كل شيء محفوظ عندنا';}
 function push(fn,k,b){Q=Q.filter(x=>x.k!==k);Q.push({fn,k,b});saveQ();flush();}
 let flushing=false;
+/* tell Osama's bot about measurements / notes right away (the server also sweeps every hour, so nothing is lost offline) */
+const ping=()=>fetch(SB+'/functions/v1/app-notify',{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({token:T}),keepalive:true}).catch(()=>{});
 async function flush(){
   if(flushing)return;flushing=true;
-  while(Q.length){const x=Q[0];try{await rpc(x.fn,x.b);Q.shift();saveQ();}catch(e){break;}}
+  while(Q.length){const x=Q[0];try{await rpc(x.fn,x.b);Q.shift();saveQ();if(x.fn==='app_note')ping();}catch(e){break;}}
   flushing=false;
 }
 function keep(){localStorage.setItem('o2f_ticks',JSON.stringify(ticks));localStorage.setItem('o2f_notes',JSON.stringify(notes));localStorage.setItem('o2f_wts',JSON.stringify(wts));}
@@ -229,7 +231,7 @@ function openMeasure(kind){
     const d={};document.querySelectorAll('[data-mk]').forEach(i=>{if(i.value)d[i.dataset.mk]=+i.value});
     if(!(d.kg>=30&&d.kg<=300)){toast('اكتب الوزن صحيح 🙏');return}
     const b=$('#ms-send');b.disabled=true;
-    try{if(!await rpc('app_measure',{p_token:T,p_kind:kind,p_data:d}))throw 0;
+    try{if(!await rpc('app_measure',{p_token:T,p_kind:kind,p_data:d}))throw 0;ping();
       wts[D.today]=d.kg;keep();push('app_weight','w|'+D.today,{p_token:T,p_day:D.today,p_kg:d.kg});
       D.last_measure=D.today;$('#msheet').classList.remove('show');render();toast('✅ وصلتني قياساتك');}
     catch(e){toast('النت ضعيف، جرّب مرة ثانية')}
