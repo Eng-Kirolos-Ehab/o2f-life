@@ -95,6 +95,17 @@ textarea{min-height:48px}
 .sync{font-size:11px;color:var(--mut);text-align:center;margin-top:12px}
 .err{text-align:center;padding:60px 20px;color:var(--mut)}
 h4{font-size:13px;color:var(--mut);margin:18px 4px 8px;font-weight:600}
+/* trial skin (only with ?old=1, reached from the new home screen) */
+.n3{--bg:#0f2231;--card:#1a3444;--line:rgba(190,220,232,.14);--tx:#eaf1f3;--mut:#a9bfc8;--gold:#e9bd5c;--gold2:#f7dd98;--ok:#5fcf9e}
+.n3 body{background:radial-gradient(120% 420px at 80% -8%,#2b4c60,rgba(43,76,96,0)),#0f2231}.n3 .wrap{max-width:460px;padding:14px 20px}
+.n3 .top img,.n3 .top .tag,.n3 .it .ic,.n3 .install{display:none!important}.n3 .top h1{font-size:25px}.n3 #bk{width:44px;height:48px;border:0;background:none;padding:0;margin-inline-start:-10px}.n3 #bk svg{width:27px;height:27px;fill:none;stroke:#e6eef1;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.n3 .ring{background:none;border:0;padding:4px 0 10px;gap:20px}.n3 .ring svg{width:104px;height:104px}.n3 .ring b{font-size:36px}.n3 .ring small,.n3 .ring .wk{font-size:14.5px}
+.n3 .days{gap:2px}.n3 .day{background:none;border:0;font-size:12px;border-radius:20px;padding:10px 0 14px}.n3 .day b{font-size:19px}.n3 .day.on{background:#234355}.n3 .day i{bottom:7px}
+.n3 .it,.n3 .card,.n3 .q{border:0;border-radius:26px;padding:18px 20px}.n3 .it{cursor:pointer}.n3 .it .nm,.n3 .card h3,.n3 .q h3{font-size:17px;font-weight:700}.n3 .it .nm small,.n3 .card p{font-size:14px;line-height:1.8}
+.n3 .tg{width:36px;height:36px;border-radius:50%;background:rgba(190,220,232,.12)}.n3 .tg::after{inset:0;margin:auto;width:9px;height:16px;border-radius:0;background:none;border:solid transparent;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}.n3 .tg.on{background:linear-gradient(#ffd67a,#ee9a35)}.n3 .tg.on::after{right:0;background:none;border-color:#33230a}
+.n3 .ct button{width:42px;height:42px;border:0;background:rgba(190,220,232,.12);font-size:22px}.n3 .cups{display:none}
+.n3 .card.hl{background:#234355}.n3 .btn{border-radius:30px;padding:19px;font-size:17px}.n3 .gold{background:linear-gradient(#ffd67a,#ee9a35);color:#33230a}.n3 .ghost{border-color:rgba(233,189,92,.5);color:var(--gold2)}.n3 input,.n3 textarea,.n3 .chip{background:#122a39;border:0;border-radius:18px;padding:14px 16px}.n3 .chip{border-radius:24px;font-size:15px}.n3 .chip.on{background:var(--gold)}.n3 h4{font-size:17px;color:var(--tx);font-weight:800;margin:24px 4px 10px}
+.n3 .pop>div{background:#1a3444;border:0;border-radius:32px}.n3 .toast{background:#eaf1f3;color:#173040;border:0}.n3 .done-box{border:0;background:rgba(95,207,158,.14);border-radius:26px}
 </style>
 </head>
 <body>
@@ -392,6 +403,9 @@ function welcome(){
   window._afterPop=()=>{$('#pop-b').textContent='تمام 🤍';if(!D.push)enablePush(true)};
 }
 /* ---------- boot ---------- */
+/* trial skin: whole row is touchable, no emoji, a way back to the new home */
+if(qs.has('old')){document.documentElement.classList.add('n3');const E=/[\p{Extended_Pictographic}\uFE0F\u200D]+\s?/gu,clean=()=>{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())if(!/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName)&&E.test(n.data)){E.lastIndex=0;n.data=n.data.replace(E,'')}const t=document.querySelector('#app .top');if(t&&!t.querySelector('#bk')){const b=document.createElement('button');b.id='bk';b.setAttribute('aria-label','رجوع');b.innerHTML='<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>';b.onclick=()=>location.replace('h3/');t.prepend(b);t.querySelector('h1').textContent='تقدّمك'}};
+new MutationObserver(clean).observe(document.body,{childList:true,subtree:true});addEventListener('click',e=>{const i=e.target.closest('.it');if(i&&!e.target.closest('button')){const b=i.querySelector('.tg');b&&b.click()}})}
 /* new home screen, on trial for one test account only (hash, not the token). ?old=1 always opens this page */
 async function trial(){try{if(qs.has('old')||!T||!crypto.subtle)return false;const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(T));return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('').startsWith('1e123773e881586d611a6840')}catch(e){return false}}
 async function boot(){
