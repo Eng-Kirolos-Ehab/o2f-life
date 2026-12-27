@@ -392,7 +392,10 @@ function welcome(){
   window._afterPop=()=>{$('#pop-b').textContent='تمام 🤍';if(!D.push)enablePush(true)};
 }
 /* ---------- boot ---------- */
+/* new home screen, on trial for one test account only (hash, not the token). ?old=1 always opens this page */
+async function trial(){try{if(qs.has('old')||!T||!crypto.subtle)return false;const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(T));return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('').startsWith('1e123773e881586d611a6840')}catch(e){return false}}
 async function boot(){
+  if(await trial()){location.replace('h3/');return}
   if(!T){$('#app').innerHTML='<div class="err">الصق هنا اللينك اللي أرسلته لك 🤍<input id="tin" placeholder="o2-f.com/app/?t=..." style="direction:ltr"><button class="btn gold" id="tok" style="margin-top:10px">دخول</button></div>';
   $('#tok').onclick=()=>{const v=$('#tin').value.trim();const m=v.match(/[a-f0-9]{24}/i);if(m){T=m[0];localStorage.setItem('o2f_t',T);boot();}else toast('اللينك مو صحيح');};return}
   ticks=JSON.parse(localStorage.getItem('o2f_ticks')||'{}');notes=JSON.parse(localStorage.getItem('o2f_notes')||'{}');wts=JSON.parse(localStorage.getItem('o2f_wts')||'{}');
