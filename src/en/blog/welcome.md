@@ -2,7 +2,7 @@
 title: "Welcome to the O2F Journal"
 description: "A quick note on what we'll share here — and how it fits into your transformation."
 date: 2026-01-15
-cover: "/assets/images/695_Gym_and_Fitness__Instagram_Post___1_.jpg"
+cover: "/assets/images/blog/welcome.webp"
 ---
 
 Welcome! This is the first entry in the **O2F Journal** — a place where I'll share what I've learned over the past decade as an online fitness coach with a naturopathic background.

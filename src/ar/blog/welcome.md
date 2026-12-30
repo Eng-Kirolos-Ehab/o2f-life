@@ -2,7 +2,7 @@
 title: "هلا فيك في مدوّنة O2F"
 description: "كلمة سريعة عن اللي راح أشاركه هنا — وكيف يساعدك في رحلتك."
 date: 2026-01-15
-cover: "/assets/images/695_Gym_and_Fitness__Instagram_Post___1_.jpg"
+cover: "/assets/images/blog/welcome.webp"
 ---
 
 هلا فيك! هذي أول مقالة في **مدوّنة O2F** — مكان أشارك فيه اللي تعلّمته على مدار أكثر من عشر سنين كمدرب لياقة أونلاين بخلفية في الطب الطبيعي.

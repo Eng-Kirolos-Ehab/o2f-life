@@ -5,8 +5,10 @@ eleventyExcludeFromCollections: true
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>{{ site.url }}/ar/</loc></url>
+  <url><loc>{{ site.url }}/en/</loc></url>
   {%- for p in collections.all -%}
-    {%- if p.url and not p.url.includes("/admin/") -%}
+    {%- if p.url and not p.url.includes("/admin/") and not p.url.includes("/home-v2/") and not p.url.includes("/thanks/") -%}
   <url>
     <loc>{{ site.url }}{{ p.url }}</loc>
     {%- if p.date %}

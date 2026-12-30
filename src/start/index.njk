@@ -11,6 +11,11 @@ eleventyExcludeFromCollections: true
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0B1220">
 <title>O2F رحلة البداية</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="ابدأ رحلتك مع أسامة عمران">
+<meta property="og:description" content="٨ مراحل صغيرة، تقريباً ٦ دقايق، ونبدأ خطتك.">
+<meta property="og:image" content="https://o2-f.com/assets/images/og-image.webp">
+<meta property="og:url" content="https://o2-f.com/start/">
 <link rel="icon" href="/assets/images/favicon.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap">
@@ -303,7 +308,7 @@ function render(){
 
   if(s.type==='welcome'){
     c.classList.add('stage-intro');
-    c.innerHTML=`<div class="ic">🌱</div><h1>Welcome to Osama's World</h1><p class="hint" style="margin:0">أنا الكوتش أسامة، وهذي مو استمارة مملة. هذي أول خطوة في رحلتك معاي: 8 مراحل صغيرة، تقريباً 6 دقايق، وكل إجابة ${t('تكسبك','تكسبك')} نقاط ⭐ وفي الآخر ${t('تاخذ','تاخذي')} بطاقة رحلتك.</p><button class="btn" id="go" style="width:100%">يلا نبدأ</button>`;
+    c.innerHTML=`<div class="ic">🌱</div><h1>Welcome to Osama's World</h1><p class="hint" style="margin:0">أنا المستشار أسامة، وهذي مو استمارة مملة. هذي أول خطوة في رحلتك معاي: 8 مراحل صغيرة، تقريباً 6 دقايق، وكل إجابة ${t('تكسبك','تكسبك')} نقاط ⭐ وفي الآخر ${t('تاخذ','تاخذي')} بطاقة رحلتك.</p><button class="btn" id="go" style="width:100%">يلا نبدأ</button>`;
     app.replaceChildren(c); c.querySelector('#go').onclick=()=>next(); return;
   }
   if(s.type==='intro'){
@@ -313,7 +318,7 @@ function render(){
   }
   if(s.type==='done') return renderDone(app,c);
   if(s.type==='consent'){
-    c.innerHTML=`<h2>خلاص قرّبنا! 🎉</h2><p class="hint">${t('لما تضغط الزر ينفتح لك الواتساب ورسالة فيها كل إجاباتك، اضغط إرسال بس.','لما تضغطي الزر ينفتح لك الواتساب ورسالة فيها كل إجاباتك، اضغطي إرسال بس.')}</p><label class="consent"><input type="checkbox" id="f_consent" ${A.consent?'checked':''}><span>أوافق إن الكوتش أسامة يطّلع على بياناتي وصوري وتحاليلي عشان يسوي برنامجي، وأعرف إن البرنامج توجيهات تدريب وتغذية ومو بديل عن الطبيب.</span></label><div class="nav"><button class="back" id="bk">رجوع</button><button class="btn" id="nx" ${A.consent?'':'disabled'}>${t('أرسل للكوتش على واتساب 🚀','أرسلي للكوتش على واتساب 🚀')}</button></div>`;
+    c.innerHTML=`<h2>خلاص قرّبنا! 🎉</h2><p class="hint">${t('لما تضغط الزر ينفتح لك الواتساب ورسالة فيها كل إجاباتك، اضغط إرسال بس.','لما تضغطي الزر ينفتح لك الواتساب ورسالة فيها كل إجاباتك، اضغطي إرسال بس.')}</p><label class="consent"><input type="checkbox" id="f_consent" ${A.consent?'checked':''}><span>أوافق إن المستشار أسامة يطّلع على بياناتي وصوري وتحاليلي عشان يسوي برنامجي، وأعرف إن البرنامج توجيهات تدريب وتغذية ومو بديل عن الطبيب.</span></label><div class="nav"><button class="back" id="bk">رجوع</button><button class="btn" id="nx" ${A.consent?'':'disabled'}>${t('أرسل للمستشار على واتساب 🚀','أرسلي للكوتش على واتساب 🚀')}</button></div>`;
     app.replaceChildren(c);
     const cb=c.querySelector('#f_consent'), nx=c.querySelector('#nx');
     cb.onchange=()=>{A.consent=cb.checked;nx.disabled=!cb.checked;save()};
