@@ -5,6 +5,8 @@ module.exports = function(eleventyConfig) {
   // O2F Start 30-day product: static intake + program + supplements, copied untouched
   eleventyConfig.addPassthroughCopy({ "src/start30": "start30" });
   eleventyConfig.addPassthroughCopy({ "src/app": "app" });
+  eleventyConfig.addPassthroughCopy({ "src/plan": "plan" });
+  eleventyConfig.ignores.add("src/plan/**");
   // NOTE: main.css is the Tailwind entry file (raw @tailwind directives) — it is
   // compiled separately by the tailwindcss CLI (css:build/css:watch) straight to
   // _site/assets/css/main.css. It must NOT be passthrough-copied here, or Eleventy's
