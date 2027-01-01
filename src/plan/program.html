@@ -478,7 +478,7 @@ if(PAID){$('join').style.display='none'}
 else{
  $('get').innerHTML=['3 أيام أكل كاملة تتبدّل بينها، مع البدائل وقائمة المشتريات','4 تمارين في الأسبوع تزيد كل أسبوع','متتبع يومي للـ 30 يوم','ملف المكملات الأساسية','أوقات رمضان تتضبط لحالها'].map(x=>'<li>'+x+'</li>').join('');
  $('tiers').onclick=e=>{const t=e.target.closest('.tier');if(t&&!TIERS.find(x=>x[0]==t.dataset.t)[5]){tier=t.dataset.t;$('payBox').style.display='none';drawTiers()}};drawTiers();
- if(!LOCAL)rpc('ss_sanad_left',{}).then(n=>{const t=TIERS.find(t=>t[0]=='sanad');t[2]=n>0?'ظروفك صعبة؟ هذا لك، بدون ما نسألك عن السبب. الباقي هذا الشهر: '+n+' من 10.':'مقاعد هذا الشهر اكتملت، وتتجدد أول الشهر الجاي.';t[5]=n<1;drawTiers()}).catch(()=>{});
+ if(!LOCAL)rpc('ss_sanad_left',{}).then(n=>{const t=TIERS.find(t=>t[0]=='sanad');t[2]=n>0?'ظروفك صعبة؟ هذا لك، بدون ما نسألك عن السبب. المقاعد المتاحة هذا الشهر: '+n+'.':'مقاعد هذا الشهر اكتملت، وتتجدد أول الشهر الجاي.';t[5]=n<1;drawTiers()}).catch(()=>{});
  const _m=drawMeals;drawMeals=function(){_m();if(dSel>0)$('meals').innerHTML=lockCard(prog.days[dSel].name+' جاهز لك','وجباته محسوبة على '+Math.round(C.kcal)+' سعرة. يفتح مع الاشتراك.')};
  const _t=drawTrain;drawTrain=function(){_t();if(tSel>0)$('tDay').innerHTML=lockCard(PLAN[tSel].t,(PLAN[tSel].n||PLAN[tSel].ex.length)+' تمارين جاهزة لك. تفتح مع الاشتراك.')};
  $('swP').closest('.card').style.display='none';$('shop').style.display='none';$('supLink').style.display='none';
